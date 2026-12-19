@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beagle Ice — Celulares, Eletrônicos, Móveis e Acessórios</title>
+  <meta name="description" content="Loja online Beagle Ice: smartphones, eletrônicos, móveis, games e acessórios com frete grátis acima de R$ 299, 12x sem juros e garantia de 12 meses." />
+  <meta property="og:title" content="Beagle Ice — Marketplace de Tecnologia e Móveis" />
+  <meta property="og:description" content="Ofertas em celulares, notebooks, smartwatches, TVs, projetores, streaming, games e móveis com compra segura e desconto PIX." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,3 57,17.5 57,46.5 32,61 7,46.5 7,17.5' fill='%230A4D8C'/%3E%3Cpolygon points='32,3 57,17.5 32,32 7,17.5' fill='%2300D4FF' fill-opacity='0.35'/%3E%3Cpolygon points='32,32 57,17.5 57,46.5 32,61' fill='%2300D4FF' fill-opacity='0.14'/%3E%3Cpath d='M22 25 L16 39 L23 36 L25 41 L32 45 L39 41 L41 36 L48 39 L42 25 L35 28 L29 28 Z' fill='%23FFFFFF'/%3E%3Cpolygon points='22,25 16,39 23,36 27,29' fill='%23FF6B00'/%3E%3Cpolygon points='42,25 48,39 41,36 37,29' fill='%23FF6B00'/%3E%3Cpolygon points='32,37 35,34 29,34' fill='%230A4D8C'/%3E%3Ccircle cx='28' cy='31.5' r='1.7' fill='%230A4D8C'/%3E%3Ccircle cx='36' cy='31.5' r='1.7' fill='%230A4D8C'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --azul-tech: #0A4D8C;
+      --ciano-eletrico: #00D4FF;
+      --branco: #FFFFFF;
+      --cinza-claro: #F4F6F8;
+      --laranja-oferta: #FF6B00;
+      --vermelho-promo: #E63946;
+      --verde-sucesso: #25D366;
+      --roxo-premium: #6C5CE7;
+      --preto-tech: #1A1A2E;
+      --texto-muted: #556070;
+      --borda: #DCE3EA;
+      --gradiente: linear-gradient(135deg, #0A4D8C 0%, #00D4FF 100%);
+      --sombra: 0 6px 24px rgba(10, 77, 140, .12);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--cinza-claro);
+      color: var(--preto-tech);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .topbar {
+      background: linear-gradient(90deg, #050b17 0%, #0a4d8c 48%, #e63946 100%);
+      color: var(--branco);
+      font-size: 12px;
+      padding: 8px 16px;
+      text-align: center;
+      letter-spacing: 0.2px;
+      font-weight: 700;
+    }
+
+    header {
+      background: var(--branco);
+      border-bottom: 1px solid var(--borda);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+    .header-main { display: flex; align-items: center; gap: 16px; padding: 12px 0; flex-wrap: wrap; }
+
+    .logo {
+      display: inline-flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800;
+      color: var(--azul-tech); cursor: pointer; border: none; background: transparent;
+      letter-spacing: -0.4px; padding: 0;
+    }
+    .logo:hover .logo-svg { transform: scale(1.06) rotate(-2deg); }
+    .logo-svg {
+      width: 40px; height: 40px; flex-shrink: 0; transition: transform 0.22s ease;
+      filter: drop-shadow(0 3px 8px rgba(10, 77, 140, 0.2));
+    }
+    .logo-wordmark { display: flex; flex-direction: column; line-height: 1.05; text-align: left; }
+    .logo-wordmark-top { font-size: 21px; font-weight: 900; letter-spacing: -0.5px; }
+    .logo span.ice { color: var(--laranja-oferta); }
+    .logo-tagline { font-size: 10px; font-weight: 600; letter-spacing: 0.9px; text-transform: uppercase; color: var(--texto-muted); margin-top: 2px; }
+
+    .busca {
+      flex: 1; min-width: 240px; display: flex; border: 1.5px solid var(--borda);
+      border-radius: var(--radius); overflow: hidden; background: var(--cinza-claro);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .busca:focus-within { border-color: var(--azul-tech); box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.2); background: var(--branco); }
+    .busca input { flex: 1; border: none; background: transparent; padding: 10px 14px; font-size: 14px; color: var(--preto-tech); outline: none; }
+    .busca button { border: none; background: var(--azul-tech); color: var(--branco); padding: 0 18px; font-weight: 600; font-size: 13px; cursor: pointer; }
+    .busca button:hover { background: #083d70; }
+
+    .header-icons { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .ico-btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: var(--radius);
+      border: 1px solid var(--borda); background: var(--branco); color: var(--preto-tech);
+      font-size: 13px; font-weight: 600; cursor: pointer; transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .ico-btn:hover { border-color: var(--azul-tech); color: var(--azul-tech); }
+    .cart-count { background: var(--laranja-oferta); color: var(--branco); border-radius: 999px; padding: 1px 7px; font-size: 11px; font-weight: 700; }
+    .user-box { display: inline-flex; align-items: center; gap: 8px; background: var(--cinza-claro); border: 1px solid var(--borda); border-radius: var(--radius); padding: 5px 10px; font-size: 13px; }
+    .user-avatar { width: 26px; height: 26px; border-radius: 50%; background: var(--azul-tech); color: var(--branco); display: grid; place-items: center; font-weight: 700; font-size: 12px; }
+
+    .nav-cat { background: var(--azul-tech); color: var(--branco); }
+    .nav-cat-inner { display: flex; align-items: center; flex-direction: row; gap: 2px; height: 44px; overflow-x: auto; padding: 4px 0 6px; }
+    .nav-link { background: transparent; border: none; color: rgba(255,255,255,0.92); font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap; transition: background 0.15s ease; }
+    .nav-link:hover, .nav-link.active { background: rgba(255,255,255,0.18); color: var(--branco); font-weight: 600; }
+
+    .hero {
+      position: relative; overflow: hidden;
+      background: radial-gradient(circle at 82% 18%, rgba(49, 196, 238, 0.32), transparent 22%), linear-gradient(115deg, #07182e 0%, #0b315d 62%, #0b63ce 100%);
+      color: var(--branco); border-radius: var(--radius); margin: 20px auto; box-shadow: var(--sombra); border: 1px solid rgba(0, 212, 255, 0.28);
+    }
+    .hero-grid-bg { position: absolute; inset: 0; opacity: 0.10; background-image: linear-gradient(to right, rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 36px 36px; pointer-events: none; }
+    .hero-content { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr; gap: 28px; padding: 44px 36px; align-items: center; }
+    .badge { display: inline-block; background: var(--laranja-oferta); color: var(--branco); font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.12; font-weight: 800; }
+    .hero p { margin-top: 12px; font-size: 15px; color: rgba(255,255,255,0.92); max-width: 600px; }
+    .hero-cta { display: flex; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 18px; border-radius: var(--radius); border: none; font-size: 14px; font-weight: 700; cursor: pointer; transition: transform 0.15s ease, opacity 0.15s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--laranja-oferta); color: var(--branco); }
+    .btn-blue { background: var(--azul-tech); color: var(--branco); }
+    .btn-outline { background: var(--branco); color: var(--azul-tech); border: 1.5px solid var(--azul-tech); }
+    .btn-green { background: var(--verde-sucesso); color: var(--preto-tech); }
+    .btn-full { width: 100%; }
+
+    .selos { margin: 18px auto; }
+    .selos-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .selo { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--radius); padding: 14px 16px; display: flex; align-items: center; gap: 12px; box-shadow: var(--sombra); }
+    .selo .ic { background: rgba(10, 77, 140, 0.1); color: var(--azul-tech); font-size: 11px; font-weight: 800; padding: 6px 10px; border-radius: 999px; white-space: nowrap; }
+
+    section.page-section { padding: 28px 0; }
+    .bg-cinza { background: #EAEFF4; border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); }
+    .section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 12px; flex-wrap: wrap; }
+    .section-title { font-size: 22px; font-weight: 800; color: var(--preto-tech); }
+
+    .cat-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+    .cat-card { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--radius); padding: 18px 14px; text-align: left; cursor: pointer; box-shadow: var(--sombra); transition: border-color 0.15s ease, transform 0.15s ease; }
+    .cat-card:hover { border-color: var(--azul-tech); transform: translateY(-2px); }
+    .cat-card .ic { display: inline-block; font-size: 11px; font-weight: 700; color: var(--azul-tech); background: rgba(0, 212, 255, 0.16); padding: 4px 8px; border-radius: 6px; margin-bottom: 10px; }
+    .cat-card h3 { font-size: 14px; font-weight: 700; }
+    .cat-card p { font-size: 12px; color: var(--texto-muted); margin-top: 4px; }
+
+    .grid { display: grid; gap: 16px; }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+
+    .produto { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--sombra); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+    .produto:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(10, 77, 140, 0.16); }
+    .produto-img { position: relative; height: 185px; background: linear-gradient(145deg, #E8EEF5, #DCE6F2); display: grid; place-items: center; color: var(--azul-tech); font-weight: 800; font-size: 14px; padding: 16px; text-align: center; cursor: pointer; overflow: hidden; }
+    .produto-img.has-photo { background: var(--branco); border-bottom: 1px solid var(--borda); padding: 12px; }
+    .produto-img img { max-width: 100%; max-height: 158px; width: auto; height: auto; object-fit: contain; transition: transform 0.25s ease; }
+    .produto:hover .produto-img img { transform: scale(1.04); }
+    .produto-tag { position: absolute; top: 10px; left: 10px; background: var(--vermelho-promo); color: var(--branco); font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 6px; z-index: 2; }
+    .produto-tag.novo { background: var(--roxo-premium); }
+    .produto-body { padding: 14px; display: flex; flex-direction: column; flex: 1; }
+    .produto-cat { font-size: 11px; text-transform: uppercase; color: var(--texto-muted); font-weight: 700; }
+    .produto-title { font-size: 15px; font-weight: 700; margin-top: 4px; cursor: pointer; }
+    .produto-title:hover { color: var(--azul-tech); }
+    .estrelas { font-size: 12px; color: var(--azul-tech); font-weight: 700; margin-top: 6px; }
+    .preco-antigo { font-size: 12px; color: var(--texto-muted); text-decoration: line-through; margin-top: 10px; }
+    .preco { font-size: 20px; font-weight: 800; color: var(--azul-tech); }
+    .parcelas { font-size: 12px; color: var(--texto-muted); margin-bottom: 12px; }
+
+    .loja-layout { display: grid; grid-template-columns: 250px 1fr; gap: 20px; align-items: start; }
+    .filtros, .resumo, .form-box, .card-box { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--radius); padding: 18px; box-shadow: var(--sombra); }
+    .filtro-grupo { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--borda); }
+    .filtro-grupo h4 { font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+    .filtro-grupo label { display: flex; align-items: center; gap: 8px; font-size: 13px; margin-bottom: 6px; cursor: pointer; }
+
+    .produto-detalhe { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .galeria { background: var(--gradiente); color: var(--branco); border-radius: var(--radius); min-height: 360px; display: grid; place-items: center; font-size: 28px; font-weight: 800; padding: 24px; text-align: center; overflow: hidden; }
+    .galeria.has-photo { background: var(--branco); border: 1px solid var(--borda); box-shadow: var(--sombra); }
+    .galeria img { max-width: 100%; max-height: 380px; width: auto; height: auto; object-fit: contain; }
+
+    .beneficios-lista { list-style: none; display: grid; gap: 8px; margin: 14px 0; font-size: 13px; }
+    .beneficios-lista li { padding-left: 16px; position: relative; }
+    .beneficios-lista li::before { content: "•"; position: absolute; left: 0; color: var(--azul-tech); font-weight: 900; }
+    .detalhe-cta { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0; }
+
+    .carrinho-layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 20px; align-items: start; }
+    .carrinho-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--branco); border: 1px solid var(--borda); border-radius: var(--radius); padding: 14px; margin-bottom: 10px; }
+    .resumo .linha { display: flex; justify-content: space-between; margin: 8px 0; font-size: 14px; }
+    .resumo .total { font-size: 18px; font-weight: 800; border-top: 1px solid var(--borda); padding-top: 12px; margin-top: 12px; color: var(--azul-tech); }
+
+    .depo { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--radius); padding: 18px; box-shadow: var(--sombra); }
+    .depo .autor { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+    .depo .avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--azul-tech); color: var(--branco); display: grid; place-items: center; font-weight: 700; font-size: 12px; }
+
+    .cta-banner { background: linear-gradient(110deg, #07182e 0%, #0b3d72 62%, #0b63ce 100%); color: var(--branco); border-radius: var(--radius); padding: 32px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; box-shadow: var(--sombra); }
+    .newsletter { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--radius); padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+
+    .campo { margin-bottom: 12px; }
+    .campo label { display: block; font-size: 13px; font-weight: 700; color: var(--azul-tech); margin-bottom: 5px; }
+    .campo input, .campo select, .campo textarea { width: 100%; padding: 10px 12px; border-radius: var(--radius); border: 1.5px solid var(--borda); font-size: 14px; background: var(--branco); }
+
+    .faq-item { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
+    .faq-q { width: 100%; text-align: left; background: var(--branco); border: none; padding: 16px 18px; font-size: 15px; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; }
+    .faq-a { display: none; padding: 0 18px 16px; font-size: 14px; color: var(--texto-muted); }
+    .faq-item.open .faq-a { display: block; }
+
+    .login-shell { min-height: 78vh; display: grid; place-items: center; padding: 32px 16px; background: var(--gradiente); }
+    .login-card { width: 100%; max-width: 450px; background: var(--branco); border-radius: 16px; padding: 34px; box-shadow: 0 18px 48px rgba(10, 77, 140, 0.28); }
+    .login-brand { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .login-logo { font-size: 28px; font-weight: 900; color: var(--azul-tech); text-align: center; letter-spacing: -0.5px; }
+    .login-logo span { color: var(--laranja-oferta); }
+    .login-sub { text-align: center; color: var(--texto-muted); font-size: 13px; margin-top: 2px; }
+    .login-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--cinza-claro); padding: 4px; border-radius: 10px; margin: 20px 0; }
+    .login-tab { border: none; background: transparent; padding: 9px; border-radius: 8px; font-weight: 700; font-size: 13px; cursor: pointer; color: var(--texto-muted); }
+    .login-tab.active { background: var(--branco); color: var(--azul-tech); box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .btn-google { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 10px 14px; border-radius: var(--radius); border: 1.5px solid var(--borda); background: var(--branco); font-weight: 700; font-size: 13px; cursor: pointer; }
+    .divisor { display: flex; align-items: center; gap: 10px; color: var(--texto-muted); font-size: 12px; margin: 16px 0; }
+    .divisor::before, .divisor::after { content: ""; flex: 1; height: 1px; background: var(--borda); }
+    .senha-box { position: relative; }
+    .senha-box button { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); border: none; background: transparent; color: var(--azul-tech); font-weight: 700; font-size: 12px; cursor: pointer; }
+
+    .msg { padding: 11px 14px; border-radius: 10px; font-size: 13px; font-weight: 600; margin-top: 12px; display: none; }
+    .msg.erro { display: block; background: #FDECEA; color: var(--vermelho-promo); border: 1px solid #F5C2C7; }
+    .msg.sucesso { display: block; background: #E9F9EF; color: #137A3A; border: 1px solid #A3E4BE; }
+    .msg.info { display: block; background: #E7F4FE; color: var(--azul-tech); border: 1px solid #B6DCFA; }
+
+    footer { background: var(--preto-tech); color: #CBD5E1; margin-top: 40px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 24px; padding: 40px 0 24px; }
+    footer h4 { color: var(--branco); font-size: 14px; margin-bottom: 12px; }
+    footer ul { list-style: none; display: grid; gap: 7px; font-size: 13px; }
+    footer button.f-link { background: transparent; border: none; color: #CBD5E1; font-size: 13px; cursor: pointer; text-align: left; }
+    footer button.f-link:hover { color: var(--ciano-eletrico); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding: 16px 0 26px; font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+    .whats { position: fixed; right: 20px; bottom: 20px; z-index: 60; background: var(--verde-sucesso); color: var(--preto-tech); font-weight: 800; font-size: 13px; padding: 12px 20px; border-radius: 999px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); }
+    .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(16px); background: var(--preto-tech); color: var(--branco); padding: 12px 20px; border-radius: var(--radius); font-size: 13px; font-weight: 600; opacity: 0; pointer-events: none; transition: all 0.25s ease; z-index: 80; }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(26, 26, 46, 0.65); display: none; place-items: center; z-index: 90; padding: 16px; }
+    .modal-backdrop.open { display: grid; }
+    .modal-card { background: var(--branco); border-radius: var(--radius); max-width: 680px; width: 100%; max-height: 82vh; overflow: auto; padding: 24px; box-shadow: var(--sombra); }
+    pre.tree { background: var(--preto-tech); color: var(--ciano-eletrico); padding: 16px; border-radius: 10px; font-size: 12px; overflow-x: auto; margin: 14px 0; }
+
+    @media (max-width: 1024px) {
+      .grid-4, .cat-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-content, .produto-detalhe, .carrinho-layout, .footer-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .loja-layout, .grid-3, .selos-grid { grid-template-columns: 1fr; }
+      .nav-cat-inner { height: auto; max-height: 58vh; align-items: stretch; flex-direction: column; }
+      .nav-link { padding: 7px 9px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    Frete rápido para todo o Brasil &nbsp;•&nbsp; PIX com 5% de desconto &nbsp;•&nbsp; Produtos com nota fiscal
+  </div>
+
+  <header id="app-header">
+    <div class="container header-main">
+      <button type="button" class="logo" onclick="navigate('index.html')" aria-label="Beagle Ice — Ir para a Home">
+        <img class="logo-svg" src="assets/beagle-ice-logo.svg" alt="Beagle Ice" />
+        <span class="logo-wordmark">
+          <span class="logo-wordmark-top">Beagle <span class="ice">Ice</span></span>
+          <span class="logo-tagline">Tech &amp; Móveis</span>
+        </span>
+      </button>
+
+      <form class="busca" onsubmit="handleBusca(event)">
+        <input id="busca-input" type="search" placeholder="Buscar celulares, Roku, GTA VI, ventilador, geladeira..." aria-label="Buscar produtos" />
+        <button type="submit">Buscar</button>
+      </form>
+
+      <div class="header-icons">
+        <div id="user-logado" class="user-box" style="display:none;">
+          <button type="button" onclick="navigate('conta.html')" style="display:inline-flex;align-items:center;gap:8px;background:transparent;border:none;cursor:pointer;font-weight:700;">
+            <span id="user-avatar" class="user-avatar">B</span>
+            <span id="user-nome">Olá, Cliente</span>
+          </button>
+          <button id="btn-sair" type="button" class="ico-btn" style="padding:5px 10px;font-size:12px;">Sair</button>
+        </div>
+
+        <button type="button" id="btn-entrar" class="ico-btn" onclick="navigate('login.html')">Entrar</button>
+
+        <button type="button" class="ico-btn" onclick="navigate('carrinho.html')">
+          Carrinho <span class="cart-count">0</span>
+        </button>
+
+        <button type="button" class="ico-btn" onclick="toggleStructureModal(true)">Estrutura</button>
+      </div>
+    </div>
+
+    <nav class="nav-cat" aria-label="Categorias principais">
+      <div class="container nav-cat-inner">
+        <button type="button" class="nav-link" data-route="index.html" onclick="navigate('index.html')">Início</button>
+        <button type="button" class="nav-link" data-route="produtos.html" onclick="filtrarPorCategoria('Todos')">Todos os Produtos</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Celulares')">Celulares</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Streaming & TV')">Streaming &amp; TV</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('TVs')">TVs</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Projetores')">Projetores</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Games & Consoles')">Games &amp; Consoles</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Móveis')">Móveis</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Eletrônicos')">Eletrônicos</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Seguranca & RFID')">Segurança &amp; RFID</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Áudio & Retrô')">Áudio &amp; Retrô</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Fones')">Fones</button>
+        <button type="button" class="nav-link" onclick="filtrarPorCategoria('Casa & Utilidades')">Casa &amp; Utilidades</button>
+        <button type="button" class="nav-link" data-route="categorias.html" onclick="navigate('categorias.html')">Categorias</button>
+        <button type="button" class="nav-link" data-route="contato.html" onclick="navigate('contato.html')">Contato</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app-view"></main>
+
+  <footer id="app-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="color:#FFFFFF;margin-bottom:12px;" onclick="navigate('index.html')">
+            <img class="logo-svg" src="assets/beagle-ice-logo.svg" alt="Beagle Ice" />
+            <span class="logo-wordmark">
+              <span class="logo-wordmark-top" style="color:#FFFFFF;">Beagle <span class="ice">Ice</span></span>
+              <span class="logo-tagline" style="color:#94A3B8;">Tech &amp; Móveis</span>
+            </span>
+          </div>
+          <p style="font-size:13px;color:#94A3B8;">
+            Marketplace corporativo de celulares, eletrônicos, móveis, games e acessórios com garantia oficial e atendimento especializado.
+          </p>
+          <p style="font-size:12px;color:#94A3B8;margin-top:10px;">
+            Pagamentos: Cartão de Crédito, PIX, Boleto Bancário e PicPay.
+          </p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><button class="f-link" onclick="navigate('index.html')">Home</button></li>
+            <li><button class="f-link" onclick="navigate('produtos.html')">Produtos</button></li>
+            <li><button class="f-link" onclick="navigate('categorias.html')">Categorias</button></li>
+            <li><button class="f-link" onclick="navigate('blog.html')">Blog</button></li>
+            <li><button class="f-link" onclick="navigate('sobre.html')">Sobre a Beagle Ice</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ajuda e Legal</h4>
+          <ul>
+            <li><button class="f-link" onclick="navigate('faq.html')">Perguntas Frequentes</button></li>
+            <li><button class="f-link" onclick="navigate('privacidade.html')">Privacidade (LGPD)</button></li>
+            <li><button class="f-link" onclick="navigate('termos.html')">Termos de Uso</button></li>
+            <li><button class="f-link" onclick="navigate('trocas.html')">Trocas e Devoluções</button></li>
+            <li><button class="f-link" onclick="navigate('404.html')">Página 404</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li>Rua Barão de Antonina — CEP 80510-020</li>
+            <li>(41) 98834-3733</li>
+            <li>contato@beagleice.com.br</li>
+            <li>CPF 106.800.239-50</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span class="ano">2026</span> Beagle Ice. Todos os direitos reservados. CPF 106.800.239-50.</span>
+        <span>Ambiente seguro SSL/TLS</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whats" href="https://wa.me/5541988343733" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="structure-modal" class="modal-backdrop" onclick="if(event.target===this)toggleStructureModal(false)">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="font-size:18px;font-weight:800;color:var(--azul-tech);">Estrutura do Projeto beagle-ice/</h3>
+        <button type="button" class="ico-btn" onclick="toggleStructureModal(false)">Fechar</button>
+      </div>
+      <pre class="tree">beagle-ice/
+├── index.html, login.html, produtos.html, produto.html, categorias.html
+├── carrinho.html, conta.html, sobre.html, contato.html, faq.html, blog.html
+├── privacidade.html, termos.html, trocas.html, 404.html
+├── css/style.css, css/login.css
+├── js/sessao.js, js/main.js
+├── img/ (imagens dos produtos)
+├── robots.txt
+└── sitemap.xml</pre>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-blue" onclick="downloadManifest()">Baixar robots.txt / manifesto</button>
+        <button type="button" class="btn btn-outline" onclick="copySitemap()">Copiar sitemap.xml</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="auth-modal" class="modal-backdrop" onclick="if(event.target===this)closeAuthModal()">
+    <div class="modal-card" style="max-width:420px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 id="auth-modal-title" style="font-size:18px;font-weight:800;color:var(--azul-tech);">Autenticação</h3>
+        <button type="button" class="ico-btn" onclick="closeAuthModal()">Fechar</button>
+      </div>
+      <p id="auth-modal-desc" style="font-size:13px;color:var(--texto-muted);margin-bottom:14px;"></p>
+      <form onsubmit="submitAuthModal(event)">
+        <div class="campo">
+          <label for="auth-modal-email">E-mail</label>
+          <input id="auth-modal-email" type="email" required placeholder="voce@exemplo.com.br" />
+        </div>
+        <button type="submit" class="btn btn-blue btn-full">Confirmar</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const USERS_KEY = 'beagle_usuarios';
+      const SESSION_KEY = 'beagle_sessao';
+      const PRIVATE_ROUTES = ['conta.html'];
+
+      function hashSenha(str) {
+        let hash = 5381;
+        for (let i = 0; i < str.length; i++) {
+          hash = ((hash << 5) + hash) + str.charCodeAt(i);
+          hash = hash & 0xffffffff;
+        }
+        return 'djb2_' + (hash >>> 0).toString(16);
+      }
+
+      function getUsers() {
+        try {
+          const data = JSON.parse(localStorage.getItem(USERS_KEY) || '[]');
+          return Array.isArray(data) ? data : [];
+        } catch (e) { return []; }
+      }
+
+      function setUsers(users) { localStorage.setItem(USERS_KEY, JSON.stringify(users)); }
+      function setSessao(sessao) { localStorage.setItem(SESSION_KEY, JSON.stringify(sessao)); window.__beagleUser = sessao; }
+      function getSessao() { try { return JSON.parse(localStorage.getItem(SESSION_KEY) || 'null'); } catch (e) { return null; } }
+      function limparSessao() { localStorage.removeItem(SESSION_KEY); window.__beagleUser = null; }
+      function usuarioAtual() { return getSessao(); }
+      function logado() { return Boolean(getSessao() && getSessao().id); }
+
+      function logout() {
+        limparSessao();
+        showToast('Você saiu da sua conta.');
+        if (window.navigate) window.navigate('index.html', true);
+      }
+
+      function rotaAtual() { const hash = (location.hash || '').replace(/^#/, ''); return hash || window.__currentRoute || 'index.html'; }
+
+      function proteger() {
+        const atual = rotaAtual();
+        if (PRIVATE_ROUTES.includes(atual) && !logado()) { window.__currentRoute = 'login.html'; return false; }
+        return true;
+      }
+
+      function injetarUsuarioNoHeader() {
+        const sessao = usuarioAtual();
+        window.__beagleUser = sessao || null;
+        const boxLogado = document.getElementById('user-logado');
+        const btnEntrar = document.getElementById('btn-entrar');
+        const nomeEl = document.getElementById('user-nome');
+        const avatarEl = document.getElementById('user-avatar');
+        const btnSair = document.getElementById('btn-sair');
+        const btnSair2 = document.getElementById('btn-sair2');
+
+        if (sessao && sessao.nome) {
+          if (boxLogado) boxLogado.style.display = 'inline-flex';
+          if (btnEntrar) btnEntrar.style.display = 'none';
+          const primeiroNome = String(sessao.nome).trim().split(/\s+/)[0];
+          if (nomeEl) nomeEl.textContent = 'Olá, ' + primeiroNome;
+          if (avatarEl) avatarEl.textContent = primeiroNome.charAt(0).toUpperCase();
+        } else {
+          if (boxLogado) boxLogado.style.display = 'none';
+          if (btnEntrar) btnEntrar.style.display = 'inline-flex';
+        }
+
+        [btnSair, btnSair2].forEach(function (btn) {
+          if (btn && !btn.dataset.bound) {
+            btn.dataset.bound = '1';
+            btn.addEventListener('click', function () { logout(); });
+          }
+        });
+      }
+
+      window.BeagleAuth = { hashSenha, getUsers, setUsers, setSessao, getSessao, limparSessao, usuarioAtual, logado, logout, proteger, injetarUsuarioNoHeader };
+    })();
+
+    const PRODUTOS = [
+      {
+        id: 15, nome: 'Leitor de Cartão RFID Proxmark3 512M Easy V5.0 RDV4', categoria: 'Seguranca & RFID', marca: 'Vernijtrdy',
+        precoAntigo: 489, preco: 350, parcelas: '12x R$ 29,17', tag: '-28%', novo: true, vendidos: 348, aval: '4.9',
+        imagem: 'img/proxmark 3.jpg',
+        descricao: 'Proxmark3 Easy V5.0 RDV4 com 512M de memória e leitor/copiador/duplicador/decryptor de cartões RFID integrado. Suporta baixa frequência (125 kHz) e alta frequência (13,56 MHz) com antena integrada para pesquisa, auditoria e testes de vulnerabilidade em sistemas de controle de acesso.',
+        specs: ['Frequências suportadas: Baixa Frequência (125 kHz) e Alta Frequência (13,56 MHz)', 'Antenas integradas de alta e baixa frequência', 'Operações avançadas: Leitura, sniffing, clonagem', 'Interface USB, peso 143 g, marca Vernijtrdy']
+      },
+      {
+        id: 16, nome: 'Mini Projetor HY320 Wi-Fi Android 11 Smart TV Streaming', categoria: 'Projetores', marca: 'Benoy',
+        precoAntigo: 399, preco: 250, parcelas: '8x R$ 31,25', tag: '-37%', novo: true, vendidos: 730, aval: '4.9',
+        imagem: 'img/progetor 320.webp',
+        descricao: 'Transforme qualquer parede ou teto em um cinema de até 150 polegadas com o Mini Projetor Smart HY320. Android 11.0 TV Box integrado, Wi-Fi 6 Dual Band, Bluetooth 5.0, suporte a 4K UHD e rotação de 180 graus.',
+        specs: ['Sistema: Android 11.0 integrado', 'Imagem: 300 lm / 390 ANSI Lumens, suporte 4K UHD', 'Conectividade: Wi-Fi 6, Bluetooth 5.0, HDMI e USB', 'Alto-falante Hi-Fi 5W, LED 50.000h']
+      },
+      {
+        id: 17, nome: 'Smart TV HQ 32" HD Android 12 Design Slim HQS32NKHM', categoria: 'TVs', marca: 'HQ',
+        precoAntigo: 1349, preco: 990, parcelas: '12x R$ 82,50', tag: '-27%', novo: true, vendidos: 420, aval: '4.9',
+        imagem: 'img/Smart Tv Hq 32 Hd Android 12 Design Slim Hqs32nkhm.webp',
+        descricao: 'Smart TV HQ 32" HD LED Android com design slim sem bordas, ângulo de visão de 178°, som surround de 16W (2x8W) e aplicativos pré-instalados. Bivolt automático (50W).',
+        specs: ['Tela: 32" LED Slim, resolução HD', 'Conexões: 3 HDMI, 2 USB, Wi-Fi, RJ45', 'Áudio: 2x8W Surround, bivolt automático']
+      },
+      {
+        id: 18, nome: 'Roku Streaming Stick 2025 para TV HD/FHD Controle por Voz', categoria: 'Streaming & TV', marca: 'Roku',
+        precoAntigo: 329, preco: 250, parcelas: '10x R$ 25,00', tag: '2025', novo: true, vendidos: 860, aval: '4.9',
+        imagem: 'img/Roku Streaming.webp',
+        descricao: 'Transforma sua TV em smart via HDMI com acesso rápido a Netflix, YouTube, Globoplay, HBO Max, Prime Video e canais de TV ao vivo. Controle remoto com comando de voz e pilhas AAA incluídas.',
+        specs: ['Conexão direta na entrada HDMI', 'Controle remoto por voz com ajuste de volume', 'Integração com Alexa, Google Assistant, Siri e AirPlay']
+      },
+      {
+        id: 19, nome: 'Celular Samsung Galaxy A17 Com IA 256GB 8GB RAM 50MP Azul', categoria: 'Celulares', marca: 'Samsung',
+        precoAntigo: 1899, preco: 1500, parcelas: '12x R$ 125,00', tag: 'IA', novo: true, vendidos: 615, aval: '4.9',
+        imagem: 'img/Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul.webp',
+        descricao: 'Galaxy A17 com IA integrada (Gemini e Circule para Pesquisar), 256GB, 8GB RAM + RAM Plus, câmera tripla de 50MP com OIS, tela Super AMOLED de 6,7", NFC, IP54, bateria de 5.000mAh e Dual Chip.',
+        specs: ['Tela Super AMOLED de 6,7" FHD+', 'Helio G99 Octa-Core, Android 15', 'Samsung Knox Vault, NFC e IP54', 'Bateria de 5.000mAh']
+      },
+      {
+        id: 20, nome: 'TV Box Stick Smart 4K Compatível com HDMI Android Wi-Fi Portátil Com Controle', categoria: 'Streaming & TV', marca: 'SmartStick',
+        precoAntigo: 229, preco: 160, parcelas: '6x R$ 26,66', tag: '-30%', novo: true, vendidos: 540, aval: '4.8',
+        imagem: 'img/Tv Box Stick Smart 4k Compatível com Hdmi Android Wifi Portátil Com Controle.webp',
+        descricao: 'TV Box Stick portátil 4K compatível com HDMI, sistema Android, conectividade Wi-Fi e controle remoto para transformar monitores e TVs em central multimídia.',
+        specs: ['Formato stick compacto com saída HDMI', 'Suporte a reprodução 4K e Wi-Fi', 'Acompanha controle remoto']
+      },
+      {
+        id: 21, nome: 'Rádio Retrô Bluetooth AM FM USB SD Portátil Bivolt KA-1088 Vermelho', categoria: 'Áudio & Retrô', marca: 'Kapbom',
+        precoAntigo: 119, preco: 80, parcelas: '4x R$ 20,00', tag: '-33%', novo: true, vendidos: 390, aval: '4.8',
+        imagem: 'img/Rádio Retrô Bluetooth.webp',
+        descricao: 'Rádio retrô portátil KA-1088 vermelho com Bluetooth, sintonia AM/FM, entradas USB e cartão SD, alça de transporte e funcionamento bivolt automático (127/220V).',
+        specs: ['Rádio AM/FM/SW com antena telescópica', 'Bluetooth, USB e cartão SD/TF', 'Bivolt automático 127/220V']
+      },
+      {
+        id: 22, nome: 'Relógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Preto Micgeek', categoria: 'Casa & Utilidades', marca: 'Micgeek',
+        precoAntigo: 49, preco: 25, parcelas: '1x R$ 25,00', tag: '-49%', novo: true, vendidos: 970, aval: '4.9',
+        imagem: 'img/Relógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Preto Micgeek.webp',
+        descricao: 'Relógio digital de mesa com visor amplo e de alto contraste, ideal para cabeceira e quartos de idosos, exibindo horas, alarme, data, mês e temperatura.',
+        specs: ['Display LCD gigante', 'Despertador, calendário e temperatura', 'Acabamento preto compacto']
+      },
+      {
+        id: 23, nome: 'Smart TV HQ 24" HD LED Android Tela sem Bordas Bivolt', categoria: 'TVs', marca: 'HQ',
+        precoAntigo: 690, preco: 690, parcelas: '12x R$ 57,50', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Smart TV HQ 24 HD LED Android Tela sem Bordas Bivolt.avif',
+        descricao: 'Smart TV HQ de 24 polegadas com tela LED HD, sistema Android, design sem bordas e funcionamento bivolt.',
+        specs: ['Tela LED HD de 24 polegadas', 'Sistema Android', 'Alimentação bivolt']
+      },
+      {
+        id: 24, nome: 'Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost - Bege', categoria: 'Celulares', marca: 'Motorola',
+        precoAntigo: 800, preco: 800, parcelas: '12x R$ 66,67', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Moto G06 64GB 4GB RAM Bege.webp',
+        descricao: 'Smartphone Motorola Moto G06 na cor Bege, com 64GB de armazenamento, 4GB de RAM + 8GB de RAM Boost, câmera de 50MP com IA, bateria de 5.200mAh e tela de 6,9 polegadas.',
+        specs: ['64GB de armazenamento', '4GB RAM + 8GB RAM Boost', 'Câmera de 50MP com IA', 'Bateria 5.200mAh', 'Tela 6,9"']
+      },
+      {
+        id: 25, nome: 'Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost - Azul Marinho', categoria: 'Celulares', marca: 'Motorola',
+        precoAntigo: 800, preco: 800, parcelas: '12x R$ 66,67', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Moto G06 64GB 4GB RAM Azul Marinho.webp',
+        descricao: 'Smartphone Motorola Moto G06 na cor Azul Marinho, com 64GB de armazenamento, 4GB de RAM + 8GB de RAM Boost, câmera de 50MP com IA, bateria de 5.200mAh e tela de 6,9 polegadas.',
+        specs: ['64GB de armazenamento', '4GB RAM + 8GB RAM Boost', 'Câmera de 50MP com IA', 'Bateria 5.200mAh', 'Tela 6,9"']
+      },
+      {
+        id: 26, nome: 'Fone de Ouvido Sem Fio Bluetooth 6.0 Eletro Mex A6S Pro TWS IPX4 Preto', categoria: 'Fones', marca: 'Eletro Mex',
+        precoAntigo: 54, preco: 54, parcelas: '1x R$ 54,00', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Fone Bluetooth A6S Pro TWS IPX4.webp',
+        descricao: 'Fone de ouvido sem fio TWS A6S Pro com Bluetooth 6.0, som estéreo, graves potentes e proteção IPX4 contra respingos.',
+        specs: ['Bluetooth 6.0', 'Som estéreo', 'Proteção IPX4', 'Cor: Preto']
+      },
+      {
+        id: 27, nome: 'Smartwatch Watch HW8 Pro Max Série 8 Pro 45mm Preto', categoria: 'Smartwatches', marca: 'HW',
+        precoAntigo: 160, preco: 160, parcelas: '8x R$ 20,00', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Smartwatch HW8 Pro Max 45mm Preto.webp',
+        descricao: 'Smartwatch Watch HW8 Pro Max Série 8 Pro de 45 mm para Android e iOS na cor preta.',
+        specs: ['Tela de 45 mm', 'Compatível com Android e iOS', 'Cor: Preta']
+      },
+      {
+        id: 28, nome: 'Carregador Turbo 68W Universal USB-C Axivon com Cabo Tipo C', categoria: 'Carregadores', marca: 'Axivon',
+        precoAntigo: 52, preco: 52, parcelas: '1x R$ 52,00', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Carregador Turbo 68W Axivon.webp',
+        descricao: 'Carregador Turbo Axivon de 68W com USB-C, cabo Tipo C incluso, plugue bivolt de dois pinos e carregamento ultrarrápido.',
+        specs: ['Potência: 68W', 'Saída USB-C', 'Cabo Tipo C incluso', 'Bivolt', 'Cor: Preto']
+      },
+      {
+        id: 29, nome: 'Notebook Multi Ultra Intel Pentium Gold 6500Y 4GB 128GB eMMC UB361', categoria: 'Notebooks', marca: 'Multi',
+        precoAntigo: 2100, preco: 2100, parcelas: '12x R$ 175,00', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Notebook Multi Ultra UB361.avif',
+        descricao: 'Notebook Multi Ultra UB361 com Intel Pentium Gold 6500Y, 4GB de RAM, 128GB eMMC, 1TB em nuvem, tela de 14 polegadas e Windows 11.',
+        specs: ['Intel Pentium Gold 6500Y', '4GB RAM', '128GB eMMC', '1TB em nuvem', 'Tela 14"', 'Windows 11']
+      },
+      {
+        id: 30, nome: 'Headset Gamer Havit Fuxi H5D RGB P3 Preto e Vermelho', categoria: 'Fones', marca: 'Havit',
+        precoAntigo: 150, preco: 150, parcelas: '6x R$ 25,00', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Headset Gamer Havit Fuxi H5D.avif',
+        descricao: 'Headset gamer Havit Fuxi H5D RGB com drivers de 50 mm, conexão P3 e acabamento preto e vermelho.',
+        specs: ['Drivers de 50 mm', 'Iluminação RGB', 'Conexão P3', 'Cores: Preto e Vermelho']
+      },
+      {
+        id: 31,
+        nome: 'Ventilador de Teto 120W 6 Pás Silencioso com Controle Remoto Luminária LED 3 Cores de Luz',
+        categoria: 'Casa & Utilidades', marca: 'Beagle Ice',
+        precoAntigo: 99, preco: 70, parcelas: '2x R$ 35,00', tag: '-29%', novo: true, vendidos: 120, aval: '4.8',
+        imagem: 'img/Ventilador de Teto 120W 6 Pás Silencioso com Controle Remoto Luminária LED 3 Cores de Luz.webp',
+        descricao: 'Ventilador de teto branco com 6 pás, motor silencioso de 120W, luminária LED integrada com 3 cores de luz e controle remoto prático para ajustar velocidade, timer e iluminação.',
+        specs: ['Potência: 120W com 6 pás aerodinâmicas', 'Iluminação LED integrada com 3 temperaturas de cor', 'Controle remoto incluso com velocidade e timer', 'Design moderno e silencioso para quartos e salas']
+      },
+      {
+        id: 32,
+        nome: 'Controle Remoto Lelong Universal Para TV Compatível com TVs LCD',
+        categoria: 'Casa & Utilidades', marca: 'Lelong',
+        precoAntigo: 35, preco: 25, parcelas: '1x R$ 25,00', tag: '-28%', novo: true, vendidos: 450, aval: '4.7',
+        imagem: 'img/Controle Remoto Lelong Universal Para Tv Compatível com TVs LCD.webp',
+        descricao: 'Controle remoto universal Lelong compatível com diversas marcas de TVs LCD, substituição prática e configuração simples para o dia a dia.',
+        specs: ['Compatível com TVs LCD de diversas marcas', 'Teclas de atalho para Netflix, YouTube e funções smart', 'Alimentação por pilhas AAA (não inclusas)', 'Cor: Preto']
+      },
+      {
+        id: 33,
+        nome: 'Micro-Ondas de Bancada Midea MRAS21 20L com Painel Digital Branco 110V',
+        categoria: 'Casa & Utilidades', marca: 'Midea',
+        precoAntigo: 450, preco: 390, parcelas: '6x R$ 65,00', tag: '-13%', novo: true, vendidos: 85, aval: '4.9',
+        imagem: 'img/Micro-Ondas de Bancada Midea MRAS21 20L com Painel Digital Branco 110V.webp',
+        descricao: 'Micro-ondas de bancada Midea MRAS21 com capacidade de 20 litros, painel digital com menu prático e acabamento moderno em preto e branco (110V).',
+        specs: ['Capacidade: 20 litros', 'Painel digital com descongelamento e aquecimento rápido', 'Voltagem: 110V', 'Design compacto de bancada com porta espelhada']
+      },
+      {
+        id: 34,
+        nome: 'Armário de Cozinha Modulada Completa Compacta Emilly Pop com Armário e Balcão Cor Rustic/Preto',
+        categoria: 'Móveis', marca: 'Aramoveis',
+        precoAntigo: 599, preco: 500, parcelas: '10x R$ 50,00', tag: '-17%', novo: true, vendidos: 64, aval: '4.8',
+        imagem: 'img/Armário de cozinha modulada.webp',
+        descricao: 'Conjunto de cozinha modulada compacta Emilly Pop com armário aéreo, balcão e gavetas, acabamento em tons rustic e preto com puxadores metálicos.',
+        specs: ['Cozinha modulada compacta com armário e balcão', 'Acabamento em Rustic/Preto com detalhes em madeirado', 'Portas e gavetas com puxadores metálicos', 'Ideal para otimizar espaços em cozinhas compactas']
+      },
+      {
+        id: 35,
+        nome: 'Kit Cozinha Siena 6 Portas 1 Gaveta Aramoveis 1,60 Cor Cinamomo Com Grafite',
+        categoria: 'Móveis', marca: 'Aramoveis',
+        precoAntigo: 589, preco: 509, parcelas: '10x R$ 50,90', tag: '-14%', novo: true, vendidos: 52, aval: '4.8',
+        imagem: 'img/Kit Cozinha Siena 6 Portas 1 Gaveta Aramoveis 1,60 Cor Cinamomo Com Grafite.webp',
+        descricao: 'Kit de cozinha Siena da Aramoveis com 1,60m de largura, 6 portas e 1 gaveta, acabamento em Cinamomo com Grafite e estrutura resistente para organização completa.',
+        specs: ['Medidas: 1,60m de largura', 'Estrutura com 6 portas e 1 gaveta', 'Cor: Cinamomo com detalhes Grafite', 'Acompanha balcão e armário aéreo']
+      },
+      {
+        id: 36,
+        nome: 'Geladeira Brastemp Frost Free 385 Litros Duplex Branca',
+        categoria: 'Casa & Utilidades', marca: 'Brastemp',
+        precoAntigo: 2599, preco: 2200, parcelas: '12x R$ 183,33', tag: '-15%', novo: true, vendidos: 31, aval: '4.9',
+        imagem: 'img/geladeira-brastemp.webp',
+        descricao: 'Geladeira Brastemp Frost Free Duplex com 385 litros de capacidade, acabamento branco, tecnologia de circulação de ar uniforme e compartimentos práticos.',
+        specs: ['Capacidade total: 385 litros', 'Sistema Frost Free', 'Modelo Duplex Branca', 'Prateleiras reguláveis e compartimentos de porta']
+      },
+      {
+        id: 37,
+        nome: 'Grand Theft Auto VI - PlayStation 5',
+        categoria: 'Games & Consoles', marca: 'Rockstar Games',
+        precoAntigo: 490, preco: 440, parcelas: '10x R$ 44,00', tag: '-10%', novo: true, vendidos: 280, aval: '5.0',
+        imagem: 'img/Grand Theft Auto VI - PlayStation 5.jpg',
+        descricao: 'Grand Theft Auto VI para PlayStation 5, mídia física com a aguardada nova geração de mundo aberto da Rockstar Games.',
+        specs: ['Plataforma: PlayStation 5', 'Mídia física lacrada', 'Classificação indicativa: 18 anos', 'Desenvolvido por Rockstar Games']
+      },
+      {
+        id: 38,
+        nome: 'Gran Turismo 7 Edição Padrão - PlayStation 5',
+        categoria: 'Games & Consoles', marca: 'Sony / Polyphony Digital',
+        precoAntigo: 199, preco: 160, parcelas: '4x R$ 40,00', tag: '-20%', novo: true, vendidos: 145, aval: '4.9',
+        imagem: 'img/Gran Turismo 7 Edição Padrão - PlayStation 5.jpg',
+        descricao: 'Gran Turismo 7 Edição Padrão para PlayStation 5, o simulador de corrida definitivo com legendas em português e gráficos de alta fidelidade.',
+        specs: ['Plataforma: PlayStation 5', 'Edição Padrão em mídia física', 'Legendado em português', 'Classificação indicativa: L (Livre)']
+      },
+      {
+        id: 39,
+        nome: "Marvel's Spider-Man: Miles Morales - PlayStation 4",
+        categoria: 'Games & Consoles', marca: 'Sony / Insomniac Games',
+        precoAntigo: 149, preco: 110, parcelas: '3x R$ 36,67', tag: '-26%', novo: true, vendidos: 190, aval: '4.9',
+        imagem: "img/Marvel's Spider-Man: Miles Morales - PlayStation 4_.jpg",
+        descricao: "Marvel's Spider-Man: Miles Morales para PlayStation 4, ação e aventura com o herói Miles Morales em mídia física.",
+        specs: ['Plataforma: PlayStation 4', 'Mídia física', 'Classificação indicativa: 12 anos', 'Atualização para PS5 disponível']
+      },
+      {
+        id: 40,
+        nome: 'Red Dead Redemption 2 PS4 Mídia Física Legendado Em Português',
+        categoria: 'Games & Consoles', marca: 'Rockstar Games',
+        precoAntigo: 349, preco: 280, parcelas: '8x R$ 35,00', tag: '-20%', novo: true, vendidos: 210, aval: '5.0',
+        imagem: 'img/Red Dead Redemption 2 Ps4 Mídia Física Legendado Em Português Playstation 4.jpg',
+        descricao: 'Red Dead Redemption 2 para PlayStation 4, mídia física legendada em português, com o épico faroeste em mundo aberto da Rockstar.',
+        specs: ['Plataforma: PlayStation 4', 'Mídia física', 'Legendado em português (PT-BR)', 'Classificação indicativa: 18 anos']
+      },
+      {
+        id: 41,
+        nome: 'Red Dead Redemption Standard Edition PS4 Mídia Física',
+        categoria: 'Games & Consoles', marca: 'Rockstar Games',
+        precoAntigo: 220, preco: 170, parcelas: '5x R$ 34,00', tag: '-23%', novo: true, vendidos: 98, aval: '4.8',
+        imagem: 'img/Red Dead Redemption Standard Edition PS4 Mídia Física.webp',
+        descricao: 'Red Dead Redemption Standard Edition para PlayStation 4 em mídia física, incluindo também o modo Undead Nightmare.',
+        specs: ['Plataforma: PlayStation 4', 'Inclui Red Dead Redemption e Undead Nightmare', 'Mídia física', 'Classificação indicativa: 18 anos']
+      },
+      {
+        id: 42,
+        nome: 'HD 500GB + 200 Jogos Para Xbox 360',
+        categoria: 'Games & Consoles', marca: 'Seagate',
+        precoAntigo: 299, preco: 250, parcelas: '6x R$ 41,67', tag: '-16%', novo: true, vendidos: 133, aval: '4.8',
+        imagem: 'img/HD Interno Slim 2.5" para Xbox 360.avif',
+        descricao: 'HD interno Seagate de 500GB para Xbox 360 já acompanhado com 200 jogos instalados, ampliando o armazenamento e a diversão do console.',
+        specs: ['Capacidade: 500GB', 'Compatível com Xbox 360', 'Acompanha 200 jogos pré-instalados', 'Marca: Seagate (linha BarraCuda)']
+      },
+      {
+        id: 43,
+        nome: 'Controle Joystick Sem Fio PlayStation DualShock PS4',
+        categoria: 'Games & Consoles', marca: 'Sony',
+        precoAntigo: 95, preco: 70, parcelas: '2x R$ 35,00', tag: '-26%', novo: true, vendidos: 320, aval: '4.7',
+        imagem: 'img/Controle joystick sem fio Playstation Dualshock PS4.webp',
+        descricao: 'Controle sem fio DualShock para PlayStation 4, com conexão Bluetooth, touchpad, alto-falante integrado e vibração dupla.',
+        specs: ['Conexão sem fio Bluetooth', 'Touchpad e luz de status', 'Bateria recarregável integrada', 'Cor: Preto']
+      },
+      {
+        id: 44,
+        nome: 'Adaptador Bluetooth Conector PC Dongle USB Fone Ouvido 5.0',
+        categoria: 'Eletrônicos', marca: 'Beagle Ice',
+        precoAntigo: 35, preco: 25, parcelas: '1x R$ 25,00', tag: '-28%', novo: true, vendidos: 260, aval: '4.7',
+        imagem: 'img/Adaptador Bluetooth Conector Pc Dongle Usb Fone Ouvido 5.0.webp',
+        descricao: 'Adaptador Bluetooth 5.0 USB compacto para PC, ideal para conectar fones de ouvido, controles, caixas de som e outros dispositivos sem fio com estabilidade.',
+        specs: ['Versão Bluetooth: V5.0', 'Conexão: USB 2.0/3.0 plug and play', 'Compatível com Windows, fones, controles e periféricos', 'Alcance médio de até 10 metros']
+      },
+      {
+        id: 45,
+        nome: 'Produto Destaque Beagle Ice (Ref. 1387268)',
+        categoria: 'Eletrônicos', marca: 'Beagle Ice',
+        precoAntigo: 199, preco: 149, parcelas: '5x R$ 29,80', tag: 'NOVO', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/1387268.jpg',
+        descricao: 'Produto adicionado ao catálogo da Beagle Ice. Consulte mais detalhes e disponibilidade com nosso atendimento.',
+        specs: ['Garantia oficial de 12 meses', 'Envio rápido com nota fiscal']
+      },
+      {
+        id: 46,
+        nome: 'Balcão de Pia IRM para Cozinha Com 3 Portas e 1 Gaveta 120cm Cinza',
+        categoria: 'Móveis', marca: 'IRM',
+        precoAntigo: 560, preco: 450, parcelas: '10x R$ 45,00', tag: '-20%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Balcão de Pia IRM para Cozinha Com 3 Portas e 1 Gaveta 120cm Cinza.webp',
+        descricao: 'Balcão de pia IRM de 120cm para cozinha com 3 portas, 1 gaveta e acabamento cinza moderno.',
+        specs: ['Largura: 120cm', '3 portas e 1 gaveta', 'Cor: Cinza']
+      },
+      {
+        id: 47,
+        nome: 'Balcão para Pia de Cozinha 120cm Armário Gabinete 3 Portas 1 Gaveta com Pés - Blue Moby',
+        categoria: 'Móveis', marca: 'Blue Moby',
+        precoAntigo: 360, preco: 280, parcelas: '8x R$ 35,00', tag: '-22%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Balcão para Pia de Cozinha 120cm Armário Gabinete 3 Portas1 Gaveta com Pés - Blue Moby.webp',
+        descricao: 'Armário gabinete para pia de cozinha de 120cm com 3 portas, 1 gaveta e pés ajustáveis.',
+        specs: ['Largura: 120cm', '3 portas e 1 gaveta', 'Acompanha pés']
+      },
+      {
+        id: 48,
+        nome: 'BLACK+DECKER Chaleira Elétrica K2200 1250W Capacidade de 2L 110V',
+        categoria: 'Casa & Utilidades', marca: 'BLACK+DECKER',
+        precoAntigo: 165, preco: 125, parcelas: '4x R$ 31,25', tag: '-24%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/BLACK+DECKER Chaleira Elétrica K2200 1250W Capacidade de 2L 110V.jpg',
+        descricao: 'Chaleira elétrica BLACK+DECKER K2200 de 1250W com capacidade de 2 litros e voltagem 110V.',
+        specs: ['Potência: 1250W', 'Capacidade: 2L', 'Voltagem: 110V']
+      },
+      {
+        id: 49,
+        nome: 'Cadeira De Escritório Gamer Ergonômica Reclinável com Apoio Para Pés Estofado Couro Sintético Altura Ajustável Cor Azul Oblivion Nienz',
+        categoria: 'Móveis', marca: 'Nienz',
+        precoAntigo: 750, preco: 590, parcelas: '12x R$ 49,17', tag: '-21%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Cadeira De Escritório Gamer Ergonômica Reclinável com Apoio Para Pés Estofado Couro Sintético Altura Ajustável Cor Azul Oblivion Nienz.webp',
+        descricao: 'Cadeira gamer ergonômica reclinável em couro sintético com apoio para pés e altura ajustável na cor Azul Oblivion.',
+        specs: ['Reclinável com apoio para pés', 'Estofado em couro sintético', 'Cor: Azul Oblivion']
+      },
+      {
+        id: 50,
+        nome: 'Caixa Amplificada Cm-400-l 400w Rms Preta Mondial Bivolt Preto',
+        categoria: 'Áudio & Retrô', marca: 'Mondial',
+        precoAntigo: 650, preco: 500, parcelas: '10x R$ 50,00', tag: '-23%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Caixa Amplificada Cm-400-l 400w Rms Preta Mondial Bivolt Preto.webp',
+        descricao: 'Caixa amplificada Mondial CM-400-L com 400W RMS de potência, design preto e alimentação bivolt.',
+        specs: ['Potência: 400W RMS', 'Alimentação: Bivolt', 'Cor: Preto']
+      },
+      {
+        id: 51,
+        nome: 'Caixa Caixinha De Som Potente Pc Notebook Subwoofer Para Computador 6w Usb P2 Alto Falante De Mesa Coolmusic',
+        categoria: 'Eletrônicos', marca: 'Coolmusic',
+        precoAntigo: 79, preco: 56, parcelas: '2x R$ 28,00', tag: '-29%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Caixa Caixinha De Som Potente Pc Notebook Subwoofer Para Computador 6w Usb P2 Alto Falante De Mesa Coolmusic.webp',
+        descricao: 'Caixa de som de mesa com subwoofer para PC e notebook, 6W de potência, conexão USB e P2.',
+        specs: ['Potência: 6W', 'Conexão: USB e P2', 'Compatível com PC e Notebook']
+      },
+      {
+        id: 52,
+        nome: 'Chaleira Elétrica Auto Inox 1,8l 1000w 127v Ferve + Rápido',
+        categoria: 'Casa & Utilidades', marca: 'Beagle Ice',
+        precoAntigo: 69, preco: 45, parcelas: '1x R$ 45,00', tag: '-35%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Chaleira Elétrica Auto Inox 1,8l 1000w 127v Ferve + Rápido.webp',
+        descricao: 'Chaleira elétrica em inox com desligamento automático, capacidade de 1,8L e 1000W de potência (127V).',
+        specs: ['Capacidade: 1,8L', 'Potência: 1000W (127V)', 'Acabamento em inox']
+      },
+      {
+        id: 53,
+        nome: 'Conjunto Sala Jantar Mesa Madeira 4 Cadeiras Rustic',
+        categoria: 'Móveis', marca: 'Beagle Ice',
+        precoAntigo: 680, preco: 500, parcelas: '10x R$ 50,00', tag: '-26%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Conjunto Sala Jantar Mesa Madeira 4 Cadeiras Rustic.webp',
+        descricao: 'Conjunto para sala de jantar com mesa em madeira e 4 cadeiras no acabamento Rustic.',
+        specs: ['Mesa de madeira + 4 cadeiras', 'Acabamento: Rustic']
+      },
+      {
+        id: 54,
+        nome: 'Edredom Cobertor Coberdrom Sherpa Casal Queen Grosso Macio Cor Cinza LuckBaby',
+        categoria: 'Casa & Utilidades', marca: 'LuckBaby',
+        precoAntigo: 179, preco: 130, parcelas: '4x R$ 32,50', tag: '-27%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Edredom Cobertor Coberdrom Sherpa Casal Queen Grosso Macio Cor Cinza LuckBaby.webp',
+        descricao: 'Coberdrom Sherpa Casal Queen grosso e macio na cor cinza, ideal para dias frios.',
+        specs: ['Tamanho: Casal Queen', 'Toque macio Sherpa', 'Cor: Cinza']
+      },
+      {
+        id: 55,
+        nome: 'Edredom Sherpa Cobertor e Coberdrom Casal Queen Grosso Pele De Carneiro Dupla Face Preto Super Quente Casa Laura Enxovais',
+        categoria: 'Casa & Utilidades', marca: 'Casa Laura Enxovais',
+        precoAntigo: 159, preco: 110, parcelas: '3x R$ 36,67', tag: '-31%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Edredom Sherpa Cobertor e Coberdrom Casal Queen Grosso Pele De Carneiro Dupla Face Preto Super Quente Casa Laura Enxovais.webp',
+        descricao: 'Edredom coberdrom dupla face Sherpa pele de carneiro super quente para cama Casal Queen na cor preta.',
+        specs: ['Tamanho: Casal Queen', 'Dupla face Sherpa', 'Cor: Preto']
+      },
+      {
+        id: 56,
+        nome: 'Escada Alumínio 6 Degraus Dobrável Mor Até 120kg Doméstica',
+        categoria: 'Casa & Utilidades', marca: 'Mor',
+        precoAntigo: 650, preco: 500, parcelas: '10x R$ 50,00', tag: '-23%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Escada Alumínio 6 Degraus Dobrável Mor Até 120kg Doméstica.webp',
+        descricao: 'Escada dobrável de alumínio Mor com 6 degraus, leve e resistente, suportando até 120kg.',
+        specs: ['Material: Alumínio', '6 degraus dobrável', 'Capacidade: até 120kg']
+      },
+      {
+        id: 57,
+        nome: 'Fogão Delicato Plus 6 Bocas Forno Amplo de 84 Litros Mesa em Aço Inox e Acendimento Automático Clarice',
+        categoria: 'Casa & Utilidades', marca: 'Clarice',
+        precoAntigo: 1150, preco: 890, parcelas: '12x R$ 74,17', tag: '-23%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Fogão Delicato Plus 6 Bocas Forno Amplo de 84 Litros Mesa em Aço Inox e Acendimento Automático Clarice.webp',
+        descricao: 'Fogão Clarice Delicato Plus 6 bocas com forno amplo de 84 litros, mesa em aço inox e acendimento automático.',
+        specs: ['6 bocas com acendimento automático', 'Forno de 84 litros', 'Mesa em aço inox']
+      },
+      {
+        id: 58,
+        nome: 'Geladeira Consul Frost Free 297 Litros Branca',
+        categoria: 'Casa & Utilidades', marca: 'Consul',
+        precoAntigo: 1399, preco: 1100, parcelas: '12x R$ 91,67', tag: '-21%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Geladeira Consul Frost Free 297 Litros Branca .webp',
+        descricao: 'Geladeira Consul Frost Free de 297 litros na cor branca, prática e econômica para o dia a dia.',
+        specs: ['Capacidade: 297 litros', 'Sistema Frost Free', 'Cor: Branca']
+      },
+      {
+        id: 59,
+        nome: 'Kit 10 Lâmpadas Led Bulbo A60 Tkl 15w E27 Taschibra Luz Neutra (4000k)',
+        categoria: 'Casa & Utilidades', marca: 'Taschibra',
+        precoAntigo: 110, preco: 80, parcelas: '2x R$ 40,00', tag: '-27%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Kit 10 Lâmpadas Led Bulbo A60 Tkl 15w E27 Taschibra Luz Neutra (4000k).webp',
+        descricao: 'Kit com 10 lâmpadas LED Bulbo A60 Taschibra de 15W, base E27 e luz neutra 4000K.',
+        specs: ['Quantidade: 10 unidades', 'Potência: 15W cada (E27)', 'Temperatura: 4000K (Luz Neutra)']
+      },
+      {
+        id: 60,
+        nome: 'Kit Utensílios Cozinha 12 Peças Silicone Cabo Madeira',
+        categoria: 'Casa & Utilidades', marca: 'Beagle Ice',
+        precoAntigo: 99, preco: 70, parcelas: '2x R$ 35,00', tag: '-29%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Kit Utensílios Cozinha 12 Peças Silicone Cabo Madeira.webp',
+        descricao: 'Kit com 12 peças de utensílios de cozinha em silicone com cabo de madeira.',
+        specs: ['12 peças', 'Silicone resistente com cabo de madeira']
+      },
+      {
+        id: 61,
+        nome: 'Mesa Gamer P/ Computador Pc Notebook Quarto Preto',
+        categoria: 'Móveis', marca: 'Beagle Ice',
+        precoAntigo: 260, preco: 190, parcelas: '6x R$ 31,67', tag: '-27%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Mesa Gamer Computador Pc Notebook Quarto Preto.webp',
+        descricao: 'Mesa gamer preta para computador, PC e notebook, ideal para setups no quarto ou escritório.',
+        specs: ['Cor: Preto', 'Design funcional para setup gamer']
+      },
+      {
+        id: 62,
+        nome: 'Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico',
+        categoria: 'Casa & Utilidades', marca: 'Mackie',
+        precoAntigo: 149, preco: 105, parcelas: '3x R$ 35,00', tag: '-30%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico.webp',
+        descricao: 'Parafusadeira sem fio recarregável Mackie com luz de LED, 2 baterias e maleta de acessórios para uso doméstico.',
+        specs: ['Acompanha 2 baterias', 'Maleta de acessórios inclusa', 'Luz de LED integrada']
+      },
+      {
+        id: 63,
+        nome: 'PC Gamer completo i7 / i5 / i3 | 16GB - GTX 750 GDDR5 - 256GB, Monitor 19" | Garantia 12 Meses',
+        categoria: 'Eletrônicos', marca: 'Beagle Ice',
+        precoAntigo: 1750, preco: 1350, parcelas: '12x R$ 112,50', tag: '-23%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/PC Gamer completo i7 .webp',
+        descricao: 'PC Gamer completo com 16GB de memória, placa de vídeo GTX 750 GDDR5, SSD 256GB, monitor de 19" e garantia de 12 meses.',
+        specs: ['16GB RAM + SSD 256GB', 'Placa de vídeo GTX 750 GDDR5', 'Monitor 19" + Garantia 12 Meses']
+      },
+      {
+        id: 64,
+        nome: 'Pc Gamer Cpu Completo I5 8gb Ssd 240gb Monitor 19 Kit Gamer',
+        categoria: 'Eletrônicos', marca: 'Beagle Ice',
+        precoAntigo: 1950, preco: 1550, parcelas: '12x R$ 129,17', tag: '-21%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Pc Gamer Cpu Completo I5 8gb Ssd 240gb Monitor 19 Kit Gamer.webp',
+        descricao: 'PC Gamer completo com processador Core i5, 8GB RAM, SSD 240GB, monitor de 19" e kit gamer.',
+        specs: ['Intel Core i5', '8GB RAM + SSD 240GB', 'Monitor 19" + Kit Gamer']
+      },
+      {
+        id: 65,
+        nome: 'QUEIMA DE ESTOQUE - Armário Suspenso para Cozinha com Nicho Multiuso e 4 Portas',
+        categoria: 'Móveis', marca: 'Beagle Ice',
+        precoAntigo: 420, preco: 300, parcelas: '10x R$ 30,00', tag: 'QUEIMA', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/QUEIMA DE ESTOQUE - Armário Suspenso para Cozinha com Nicho Multiuso e 4 Portas.jpeg',
+        descricao: 'Armário aéreo suspenso para cozinha com 4 portas e nicho multiuso em oferta de queima de estoque.',
+        specs: ['4 portas', 'Nicho multiuso integrado']
+      },
+      {
+        id: 66,
+        nome: 'QUEIMA DE ESTOQUE - Buffet Aparador Design Vintage com 4 Portas e Prateleira Multiuso',
+        categoria: 'Móveis', marca: 'Beagle Ice',
+        precoAntigo: 299, preco: 200, parcelas: '6x R$ 33,33', tag: 'QUEIMA', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/QUEIMA DE ESTOQUE - Buffet Aparador Design Vintage com 4 Portas e Prateleira Multiuso.webp',
+        descricao: 'Buffet aparador com design vintage, 4 portas e prateleira multiuso em oferta de queima de estoque.',
+        specs: ['Design vintage', '4 portas e prateleira multiuso']
+      },
+      {
+        id: 67,
+        nome: 'Rack Para Sala Bancada Portas Estante Tv Até 58 Home Helena',
+        categoria: 'Móveis', marca: 'Helena',
+        precoAntigo: 460, preco: 350, parcelas: '10x R$ 35,00', tag: '-24%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Rack Para Sala Bancada Portas Estante Tv Até 58 Home Helena.webp',
+        descricao: 'Rack bancada Home Helena para sala com portas e suporte para TVs de até 58 polegadas.',
+        specs: ['Suporta TVs até 58"', 'Com portas e espaço para aparelhos']
+      },
+      {
+        id: 68,
+        nome: "Smart TV 32WDSNMX 32'' HD LED",
+        categoria: 'TVs', marca: 'Beagle Ice',
+        precoAntigo: 1150, preco: 890, parcelas: '12x R$ 74,17', tag: '-23%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: "img/Smart TV 32WDSNMX 32'' HD LED.webp",
+        descricao: 'Smart TV 32WDSNMX de 32 polegadas com tela LED HD e recursos inteligentes.',
+        specs: ['Tela: 32" LED HD', 'Modelo: 32WDSNMX']
+      },
+      {
+        id: 69,
+        nome: 'Sofá 3 Lugares Retrátil e Reclinável Cama inBox Compact 1,80m Velusoft Cinza',
+        categoria: 'Móveis', marca: 'Cama inBox',
+        precoAntigo: 2150, preco: 1690, parcelas: '12x R$ 140,83', tag: '-21%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Sofá 3 Lugares Retrátil e Reclinável Cama inBox Compact 1,80m Velusoft Cinza.webp',
+        descricao: 'Sofá Cama inBox Compact 3 lugares retrátil e reclinável de 1,80m revestido em Velusoft cinza.',
+        specs: ['3 lugares retrátil e reclinável', 'Largura: 1,80m', 'Tecido Velusoft Cinza']
+      },
+      {
+        id: 70,
+        nome: 'Suporte de Mesa para Celular Ajustável Articulado Tablet Smartphone (Branco)',
+        categoria: 'Eletrônicos', marca: 'Beagle Ice',
+        precoAntigo: 39, preco: 25, parcelas: '1x R$ 25,00', tag: '-36%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Suporte de Mesa para Celular Ajustável Articulado Tablet Smartphone (Branco).jpg',
+        descricao: 'Suporte de mesa articulado e ajustável para celular, smartphone e tablet na cor branca.',
+        specs: ['Ajustável e articulado', 'Cor: Branco']
+      },
+      {
+        id: 71,
+        nome: 'Suporte Universal De Celular Mesa Escritório Portatil Ajuste',
+        categoria: 'Eletrônicos', marca: 'Beagle Ice',
+        precoAntigo: 45, preco: 30, parcelas: '1x R$ 30,00', tag: '-33%', novo: true, vendidos: 0, aval: 'Novo',
+        imagem: 'img/Suporte Universal De Celular Mesa Escritório Portatil Ajuste.webp',
+        descricao: 'Suporte universal portátil para celular com ajuste de ângulo para mesa e escritório.',
+        specs: ['Universal e portátil', 'Ângulo ajustável']
+      }
+    ];
+
+    if (!window.__beagleUser && window.BeagleAuth && window.BeagleAuth.usuarioAtual()) {
+      window.__beagleUser = window.BeagleAuth.usuarioAtual();
+    }
+
+    function getUid() {
+      const u = (window.BeagleAuth && window.BeagleAuth.usuarioAtual()) || window.__beagleUser;
+      return (u && u.id) ? u.id : 'visitante';
+    }
+
+    function cartKey() { return 'beagle_cart_' + getUid(); }
+    function getCarrinho() { try { const raw = JSON.parse(localStorage.getItem(cartKey()) || '[]'); return Array.isArray(raw) ? raw : []; } catch (e) { return []; } }
+    function setCarrinho(c) { localStorage.setItem(cartKey(), JSON.stringify(c)); updateCartCount(); }
+
+    function updateCartCount() {
+      const itens = getCarrinho();
+      const totalQtd = itens.reduce((acc, item) => acc + (item.qtd || 1), 0);
+      document.querySelectorAll('.cart-count').forEach((el) => { el.textContent = String(totalQtd); });
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+    }
+
+    function addCarrinhoById(id) {
+      const p = PRODUTOS.find((item) => item.id === Number(id));
+      if (!p) return;
+      const carrinho = getCarrinho();
+      const existente = carrinho.find((item) => item.id === p.id || item.nome === p.nome);
+      if (existente) existente.qtd += 1;
+      else carrinho.push({ id: p.id, nome: p.nome, preco: Number(p.preco), qtd: 1 });
+      setCarrinho(carrinho);
+      showToast(p.nome + ' adicionado ao carrinho.');
+    }
+
+    function formatBRL(v) { return Number(v).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); }
+
+    function makeFallbackSvgDataUri(produto) {
+      const label = String(produto.marca || produto.categoria || 'Beagle Ice').replace(/[<>&"]/g, '');
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220"><rect width="320" height="220" fill="#EEF4FA"/><polygon points="160,26 204,52 204,104 160,130 116,104 116,52" fill="#0A4D8C"/><polygon points="160,44 188,60 188,96 160,112 132,96 132,60" fill="#00D4FF" fill-opacity="0.35"/><text x="160" y="168" font-family="Inter,sans-serif" font-size="16" font-weight="800" fill="#0A4D8C" text-anchor="middle">${label}</text><text x="160" y="192" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#556070" text-anchor="middle">Beagle Ice</text></svg>`;
+      return 'data:image/svg+xml,' + encodeURIComponent(svg);
+    }
+
+    function applyProductMedia() {
+      const view = document.getElementById('app-view');
+      if (!view) return;
+      view.querySelectorAll('img[data-product-id]').forEach((img) => {
+        const id = Number(img.getAttribute('data-product-id'));
+        const p = PRODUTOS.find((item) => item.id === id);
+        if (!p || !p.imagem) return;
+        const fallbackUri = makeFallbackSvgDataUri(p);
+        img.onerror = function () { this.onerror = null; this.src = fallbackUri; };
+        img.src = p.imagem;
+      });
+    }
+
+    let estadoFiltro = { categoria: 'Todos', faixa: 'all', marca: 'Todos', ordem: 'relevantes', busca: '' };
+    let produtoSelecionadoId = 37;
+    let authModalMode = null;
+    let authRecoverEmail = '';
+
+    function navigate(route, replace) {
+      window.__currentRoute = route;
+      if (replace) location.replace('#' + route);
+      else location.hash = '#' + route;
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filtrarPorCategoria(cat) { estadoFiltro.categoria = cat; estadoFiltro.busca = ''; navigate('produtos.html'); }
+
+    function handleBusca(e) {
+      e.preventDefault();
+      const input = document.getElementById('busca-input');
+      estadoFiltro.busca = (input ? input.value : '').trim().toLowerCase();
+      estadoFiltro.categoria = 'Todos';
+      navigate('produtos.html');
+    }
+
+    function abrirProduto(id) { produtoSelecionadoId = Number(id); navigate('produto.html'); }
+
+    function cardProdutoHTML(p) {
+      const mediaHtml = p.imagem
+        ? `<img data-product-id="${p.id}" alt="${p.nome.replace(/"/g, '&quot;')}" loading="lazy" />`
+        : `<span>${p.nome}</span>`;
+
+      return `
+        <article class="produto">
+          <div class="produto-img ${p.imagem ? 'has-photo' : ''}" onclick="abrirProduto(${p.id})">
+            <span class="produto-tag ${p.novo ? 'novo' : ''}">${p.tag}</span>
+            ${mediaHtml}
+          </div>
+          <div class="produto-body">
+            <span class="produto-cat">${p.categoria} — ${p.marca}</span>
+            <h3 class="produto-title" onclick="abrirProduto(${p.id})">${p.nome}</h3>
+            <div class="estrelas">${p.aval} | ${p.vendidos} vendidos</div>
+            <div class="preco-antigo">${formatBRL(p.precoAntigo)}</div>
+            <div class="preco">${formatBRL(p.preco)}</div>
+            <div class="parcelas">${p.parcelas}</div>
+            <button type="button" class="btn btn-primary btn-full" style="margin-top:auto;" onclick="addCarrinhoById(${p.id})">
+              Adicionar ao Carrinho
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderLogin() {
+      const jaLogado = window.BeagleAuth.logado();
+      return `
+        <div class="login-shell">
+          <div class="login-card">
+            <div class="login-brand">
+              <img src="assets/beagle-ice-logo.svg" alt="Beagle Ice" width="64" height="64" style="filter:drop-shadow(0 6px 16px rgba(10,77,140,0.28));" />
+              <div class="login-logo">Beagle <span>Ice</span></div>
+            </div>
+            <p class="login-sub">Acesse sua conta corporativa ou crie um cadastro gratuito</p>
+            <div class="login-tabs" role="tablist">
+              <button type="button" id="tab-entrar" class="login-tab active" onclick="trocarAbaLogin('entrar')">Entrar</button>
+              <button type="button" id="tab-criar" class="login-tab" onclick="trocarAbaLogin('criar')">Criar Conta</button>
+            </div>
+            <div id="painel-entrar">
+              <button type="button" class="btn-google" onclick="loginGoogleSimulado()">Continuar com Google</button>
+              <div class="divisor">ou entre com seu e-mail</div>
+              <form onsubmit="submitLogin(event)">
+                <div class="campo"><label for="login-email">E-mail</label><input id="login-email" type="email" required placeholder="cliente@empresa.com.br" /></div>
+                <div class="campo"><label for="login-senha">Senha</label>
+                  <div class="senha-box"><input id="login-senha" type="password" required placeholder="Digite sua senha" /><button type="button" onclick="toggleSenha('login-senha', this)">Mostrar</button></div>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;margin:10px 0 14px;">
+                  <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" checked /> Lembrar de mim</label>
+                  <button type="button" onclick="recuperarSenha()" style="background:none;border:none;color:var(--azul-tech);font-weight:700;cursor:pointer;">Esqueci minha senha</button>
+                </div>
+                <button type="submit" class="btn btn-blue btn-full">Entrar na minha conta</button>
+              </form>
+              <p style="text-align:center;font-size:12px;margin-top:14px;">Não tem conta? <button type="button" onclick="trocarAbaLogin('criar')" style="background:none;border:none;color:var(--laranja-oferta);font-weight:700;cursor:pointer;">Cadastre-se grátis</button></p>
+            </div>
+            <div id="painel-criar" style="display:none;">
+              <button type="button" class="btn-google" onclick="loginGoogleSimulado()">Cadastrar com Google</button>
+              <div class="divisor">ou preencha seus dados</div>
+              <form onsubmit="submitCadastro(event)">
+                <div class="campo"><label for="cad-nome">Nome completo</label><input id="cad-nome" type="text" required placeholder="Seu nome" /></div>
+                <div class="campo"><label for="cad-email">E-mail</label><input id="cad-email" type="email" required placeholder="voce@exemplo.com.br" /></div>
+                <div class="campo"><label for="cad-senha">Senha (mínimo 6 caracteres)</label><input id="cad-senha" type="password" required minlength="6" /></div>
+                <div class="campo"><label for="cad-conf">Confirmar senha</label><input id="cad-conf" type="password" required minlength="6" /></div>
+                <button type="submit" class="btn btn-primary btn-full">Criar minha conta</button>
+              </form>
+              <p style="text-align:center;font-size:12px;margin-top:14px;">Já possui cadastro? <button type="button" onclick="trocarAbaLogin('entrar')" style="background:none;border:none;color:var(--azul-tech);font-weight:700;cursor:pointer;">Fazer login</button></p>
+            </div>
+            <div id="msg" class="msg ${jaLogado ? 'info' : ''}">${jaLogado ? 'Você já está autenticado. Você pode voltar para a Home.' : ''}</div>
+            <p style="text-align:center;font-size:11px;color:var(--texto-muted);margin-top:18px;">Seus dados estão protegidos</p>
+          </div>
+        </div>
+      `;
+    }
+
+    function trocarAbaLogin(aba) {
+      const isEntrar = aba === 'entrar';
+      document.getElementById('tab-entrar').classList.toggle('active', isEntrar);
+      document.getElementById('tab-criar').classList.toggle('active', !isEntrar);
+      document.getElementById('painel-entrar').style.display = isEntrar ? 'block' : 'none';
+      document.getElementById('painel-criar').style.display = isEntrar ? 'none' : 'block';
+      setMsgLogin('', '');
+    }
+
+    function setMsgLogin(tipo, texto) {
+      const el = document.getElementById('msg');
+      if (!el) return;
+      el.className = tipo ? 'msg ' + tipo : 'msg';
+      el.textContent = texto;
+    }
+
+    function toggleSenha(id, btn) {
+      const inp = document.getElementById(id);
+      if (!inp) return;
+      const mostrar = inp.type === 'password';
+      inp.type = mostrar ? 'text' : 'password';
+      btn.textContent = mostrar ? 'Ocultar' : 'Mostrar';
+    }
+
+    function submitLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value.trim().toLowerCase();
+      const senha = document.getElementById('login-senha').value;
+      const users = window.BeagleAuth.getUsers();
+      const user = users.find((u) => u.email === email);
+      if (!user) { setMsgLogin('erro', 'Conta não encontrada. Verifique o e-mail ou cadastre-se.'); return; }
+      if (user.senha !== window.BeagleAuth.hashSenha(senha)) { setMsgLogin('erro', 'Senha incorreta. Tente novamente.'); return; }
+      window.BeagleAuth.setSessao({ id: user.id, nome: user.nome, email: user.email, avatar: user.avatar, google: Boolean(user.google) });
+      window.BeagleAuth.injetarUsuarioNoHeader();
+      updateCartCount();
+      setMsgLogin('sucesso', 'Login realizado com sucesso. Redirecionando...');
+      setTimeout(() => navigate('index.html', true), 700);
+    }
+
+    function submitCadastro(e) {
+      e.preventDefault();
+      const nome = document.getElementById('cad-nome').value.trim();
+      const email = document.getElementById('cad-email').value.trim().toLowerCase();
+      const senha = document.getElementById('cad-senha').value;
+      const conf = document.getElementById('cad-conf').value;
+      if (senha.length < 6) { setMsgLogin('erro', 'A senha deve ter no mínimo 6 caracteres.'); return; }
+      if (senha !== conf) { setMsgLogin('erro', 'As senhas não coincidem.'); return; }
+      const users = window.BeagleAuth.getUsers();
+      if (users.some((u) => u.email === email)) { setMsgLogin('erro', 'Este e-mail já está cadastrado.'); return; }
+      const novo = { id: 'usr_' + Date.now(), nome, email, senha: window.BeagleAuth.hashSenha(senha), avatar: nome.charAt(0).toUpperCase(), google: false, criadoEm: new Date().toISOString() };
+      users.push(novo);
+      window.BeagleAuth.setUsers(users);
+      window.BeagleAuth.setSessao({ id: novo.id, nome: novo.nome, email: novo.email, avatar: novo.avatar, google: false });
+      window.BeagleAuth.injetarUsuarioNoHeader();
+      updateCartCount();
+      setMsgLogin('sucesso', 'Conta criada com sucesso. Redirecionando...');
+      setTimeout(() => navigate('index.html', true), 700);
+    }
+
+    function openAuthModal(mode) {
+      authModalMode = mode; authRecoverEmail = '';
+      const modal = document.getElementById('auth-modal');
+      const title = document.getElementById('auth-modal-title');
+      const desc = document.getElementById('auth-modal-desc');
+      const form = modal.querySelector('form');
+      if (mode === 'google') {
+        title.textContent = 'Continuar com Google';
+        desc.textContent = 'Informe seu e-mail Google para entrar ou criar sua conta automaticamente.';
+        form.innerHTML = `<div class="campo"><label for="auth-modal-email">E-mail</label><input id="auth-modal-email" type="email" required placeholder="voce@exemplo.com.br" /></div><button type="submit" class="btn btn-blue btn-full">Confirmar</button>`;
+      } else {
+        title.textContent = 'Recuperar Senha';
+        desc.textContent = 'Digite o e-mail cadastrado para redefinir sua senha.';
+        form.innerHTML = `<div class="campo"><label for="auth-modal-email">E-mail cadastrado</label><input id="auth-modal-email" type="email" required placeholder="voce@exemplo.com.br" /></div><button type="submit" class="btn btn-blue btn-full">Continuar</button>`;
+      }
+      modal.classList.add('open');
+      setTimeout(() => document.getElementById('auth-modal-email')?.focus(), 80);
+    }
+
+    function closeAuthModal() { document.getElementById('auth-modal').classList.remove('open'); authModalMode = null; authRecoverEmail = ''; }
+
+    function submitAuthModal(e) {
+      e.preventDefault();
+      const emailInput = document.getElementById('auth-modal-email');
+      const email = emailInput ? emailInput.value.trim().toLowerCase() : '';
+      if (!email && authModalMode !== 'recover') return;
+      const users = window.BeagleAuth.getUsers();
+      if (authModalMode === 'google') {
+        let user = users.find((u) => u.email === email);
+        if (!user) {
+          const nome = email.split('@')[0].replace(/[._-]+/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+          user = { id: 'usr_g_' + Date.now(), nome: nome || 'Usuário Google', email, senha: window.BeagleAuth.hashSenha('google_oauth'), avatar: (nome || 'G').charAt(0).toUpperCase(), google: true, criadoEm: new Date().toISOString() };
+          users.push(user);
+          window.BeagleAuth.setUsers(users);
+        }
+        window.BeagleAuth.setSessao({ id: user.id, nome: user.nome, email: user.email, avatar: user.avatar, google: true });
+        window.BeagleAuth.injetarUsuarioNoHeader();
+        updateCartCount();
+        closeAuthModal();
+        setMsgLogin('sucesso', 'Autenticado via Google. Redirecionando...');
+        setTimeout(() => navigate('index.html', true), 700);
+      } else if (authModalMode === 'recover') {
+        if (!authRecoverEmail) {
+          const idx = users.findIndex((u) => u.email === email);
+          if (idx === -1) { setMsgLogin('erro', 'E-mail não encontrado.'); return; }
+          authRecoverEmail = email;
+          document.getElementById('auth-modal-title').textContent = 'Criar nova senha';
+          document.getElementById('auth-modal-desc').textContent = 'Digite uma nova senha para ' + email + '.';
+          const form = document.querySelector('#auth-modal form');
+          form.innerHTML = `<div class="campo"><label for="auth-modal-new-password">Nova senha</label><input id="auth-modal-new-password" type="password" minlength="6" required /></div><div class="campo"><label for="auth-modal-confirm-password">Confirmar nova senha</label><input id="auth-modal-confirm-password" type="password" minlength="6" required /></div><button type="submit" class="btn btn-blue btn-full">Redefinir senha</button>`;
+          return;
+        }
+        const novaSenha = document.getElementById('auth-modal-new-password').value;
+        const confirmacao = document.getElementById('auth-modal-confirm-password').value;
+        if (novaSenha.length < 6) { setMsgLogin('erro', 'A nova senha deve ter no mínimo 6 caracteres.'); return; }
+        if (novaSenha !== confirmacao) { setMsgLogin('erro', 'As novas senhas não coincidem.'); return; }
+        const idx = users.findIndex((u) => u.email === authRecoverEmail);
+        if (idx === -1) { closeAuthModal(); setMsgLogin('erro', 'Conta não encontrada.'); return; }
+        users[idx].senha = window.BeagleAuth.hashSenha(novaSenha);
+        window.BeagleAuth.setUsers(users);
+        closeAuthModal();
+        setMsgLogin('sucesso', 'Senha redefinida com sucesso. Faça login com a nova senha.');
+      }
+    }
+
+    function loginGoogleSimulado() { openAuthModal('google'); }
+    function recuperarSenha() { openAuthModal('recover'); }
+
+    function renderHome() {
+      const novidadesDestaques = [37, 34, 31, 36].map((id) => PRODUTOS.find((p) => p.id === id)).filter(Boolean);
+      const maisVendidos = [19, 18, 38, 42].map((id) => PRODUTOS.find((p) => p.id === id)).filter(Boolean);
+
+      const categorias = [
+        { ic: 'CEL', nome: 'Celulares', desc: 'Galaxy A17 IA, Moto G06' },
+        { ic: 'GAM', nome: 'Games & Consoles', desc: 'GTA VI, GT7, PS4 e Xbox 360' },
+        { ic: 'MOV', nome: 'Móveis', desc: 'Cozinhas Siena e Emilly Pop' },
+        { ic: 'STR', nome: 'Streaming & TV', desc: 'Roku Stick e TV Box 4K' },
+        { ic: 'TVS', nome: 'TVs', desc: 'Smart TVs HD e 4K' },
+        { ic: 'CAS', nome: 'Casa & Utilidades', desc: 'Geladeira, micro-ondas e ventilador' }
+      ];
+
+      return `
+        <div class="container">
+          <section class="hero">
+            <div class="hero-grid-bg"></div>
+            <div class="hero-content">
+              <div>
+                <span class="badge">Tecnologia e procedência garantida</span>
+                <h1>Tudo que você precisa, em um só lugar.</h1>
+                <p>Celulares, games, eletrodomésticos, móveis e acessórios selecionados com informações claras, garantia de 12 meses e atendimento especializado.</p>
+                <div class="hero-cta">
+                  <button type="button" class="btn btn-primary" onclick="navigate('produtos.html')">Explorar produtos</button>
+                  <a class="btn btn-outline" href="https://wa.me/5541988343733" target="_blank" rel="noopener noreferrer">Falar com especialista</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="selos">
+            <div class="selos-grid">
+              <div class="selo"><span class="ic">Frete</span><div><strong>Frete Grátis</strong><div style="font-size:12px;color:var(--texto-muted);">Acima de R$ 299</div></div></div>
+              <div class="selo"><span class="ic">Seguro</span><div><strong>Compra 100% Segura</strong><div style="font-size:12px;color:var(--texto-muted);">Proteção de dados</div></div></div>
+              <div class="selo"><span class="ic">Garantia</span><div><strong>Garantia 12 Meses</strong><div style="font-size:12px;color:var(--texto-muted);">Assistência oficial</div></div></div>
+              <div class="selo"><span class="ic">Parcele</span><div><strong>12x Sem Juros</strong><div style="font-size:12px;color:var(--texto-muted);">Cartões selecionados</div></div></div>
+            </div>
+          </section>
+
+          <section class="page-section">
+            <div class="section-head">
+              <h2 class="section-title">Compre por Categoria</h2>
+              <button type="button" class="btn btn-outline" onclick="navigate('categorias.html')">Ver todas</button>
+            </div>
+            <div class="cat-grid">
+              ${categorias.map((c) => `
+                <button type="button" class="cat-card" onclick="filtrarPorCategoria('${c.nome}')">
+                  <span class="ic">${c.ic}</span>
+                  <h3>${c.nome}</h3>
+                  <p>${c.desc}</p>
+                </button>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+
+        <section class="page-section bg-cinza">
+          <div class="container">
+            <div class="section-head">
+              <h2 class="section-title">Novidades e Ofertas em Destaque</h2>
+              <button type="button" class="btn btn-blue" onclick="navigate('produtos.html')">Ver Todos os ${PRODUTOS.length} Produtos</button>
+            </div>
+            <div class="grid grid-4">${novidadesDestaques.map(cardProdutoHTML).join('')}</div>
+          </div>
+        </section>
+
+        <section class="page-section">
+          <div class="container">
+            <div class="section-head"><h2 class="section-title">Mais Vendidos</h2></div>
+            <div class="grid grid-4">${maisVendidos.map(cardProdutoHTML).join('')}</div>
+
+            <div class="section-head" style="margin-top:34px;"><h2 class="section-title">Quem Compra, Aprova</h2></div>
+            <div class="grid grid-3">
+              <div class="depo"><div class="estrelas">5.0</div><p style="font-size:14px;margin-top:8px;">Entrega antes do prazo, aparelho lacrado e nota fiscal emitida no mesmo dia.</p><div class="autor"><span class="avatar">JP</span><div><strong>João Pedro</strong><div style="font-size:12px;color:var(--texto-muted);">São Paulo / SP</div></div></div></div>
+              <div class="depo"><div class="estrelas">5.0</div><p style="font-size:14px;margin-top:8px;">Comprei o Galaxy A17 e o Roku Streaming Stick. Desempenho excelente e envio rápido.</p><div class="autor"><span class="avatar">AC</span><div><strong>Ana Clara</strong><div style="font-size:12px;color:var(--texto-muted);">Rio de Janeiro / RJ</div></div></div></div>
+              <div class="depo"><div class="estrelas">5.0</div><p style="font-size:14px;margin-top:8px;">Atendimento objetivo pelo WhatsApp e desconto real no PIX. Recomendo a Beagle Ice.</p><div class="autor"><span class="avatar">MS</span><div><strong>Marcos Silva</strong><div style="font-size:12px;color:var(--texto-muted);">Curitiba / PR</div></div></div></div>
+            </div>
+
+            <div class="cta-banner" style="margin-top:32px;">
+              <div><h2 style="font-size:24px;font-weight:800;">Compra segura, entrega rápida</h2><p style="font-size:14px;opacity:0.92;">Atendimento para pessoas físicas e empresas em todo o Brasil.</p></div>
+              <button type="button" class="btn btn-primary" onclick="navigate('produtos.html')">Comprar Agora</button>
+            </div>
+
+            <div class="newsletter" style="margin-top:24px;">
+              <div><h3 style="font-size:18px;font-weight:800;">Receba Ofertas Exclusivas</h3><p style="font-size:13px;color:var(--texto-muted);">Cadastre seu e-mail e libere o cupom da primeira compra.</p></div>
+              <form onsubmit="event.preventDefault();showToast('Cupom liberado: PRIMEIRA10');" style="display:flex;gap:10px;flex-wrap:wrap;">
+                <input type="email" required placeholder="Seu e-mail" style="padding:10px 14px;border-radius:var(--radius);border:1.5px solid var(--borda);min-width:220px;" />
+                <button type="submit" class="btn btn-blue">Quero Cupom</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderProdutos() {
+      const cats = ['Todos','Celulares','Streaming & TV','TVs','Projetores','Games & Consoles','Móveis','Eletrônicos','Seguranca & RFID','Áudio & Retrô','Casa & Utilidades','Fones','Smartwatches','Carregadores','Notebooks'];
+      const marcas = ['Todos', ...Array.from(new Set(PRODUTOS.map((p) => p.marca)))];
+
+      let lista = PRODUTOS.filter((p) => {
+        if (estadoFiltro.categoria !== 'Todos' && p.categoria !== estadoFiltro.categoria) return false;
+        if (estadoFiltro.marca !== 'Todos' && p.marca !== estadoFiltro.marca) return false;
+        if (estadoFiltro.faixa === 'ate300' && p.preco > 300) return false;
+        if (estadoFiltro.faixa === '300a1500' && (p.preco < 300 || p.preco > 1500)) return false;
+        if (estadoFiltro.faixa === 'acima1500' && p.preco < 1500) return false;
+        if (estadoFiltro.busca) {
+          const alvo = (p.nome + ' ' + p.categoria + ' ' + p.marca + ' ' + (p.descricao || '')).toLowerCase();
+          if (!alvo.includes(estadoFiltro.busca)) return false;
+        }
+        return true;
+      });
+
+      if (estadoFiltro.ordem === 'menor') lista.sort((a, b) => a.preco - b.preco);
+      if (estadoFiltro.ordem === 'maior') lista.sort((a, b) => b.preco - a.preco);
+      if (estadoFiltro.ordem === 'vendidos') lista.sort((a, b) => b.vendidos - a.vendidos);
+
+      return `
+        <div class="container page-section">
+          <div class="section-head">
+            <div><div style="font-size:12px;color:var(--texto-muted);">Home &rsaquo; Produtos</div><h1 class="section-title">Todos os Produtos (${lista.length})</h1></div>
+            <select class="ordenar" onchange="estadoFiltro.ordem=this.value;render();" style="padding:10px 14px;border-radius:var(--radius);border:1.5px solid var(--borda);background:#fff;font-weight:600;">
+              <option value="relevantes" ${estadoFiltro.ordem==='relevantes'?'selected':''}>Mais relevantes</option>
+              <option value="menor" ${estadoFiltro.ordem==='menor'?'selected':''}>Menor preço</option>
+              <option value="maior" ${estadoFiltro.ordem==='maior'?'selected':''}>Maior preço</option>
+              <option value="vendidos" ${estadoFiltro.ordem==='vendidos'?'selected':''}>Mais vendidos</option>
+            </select>
+          </div>
+
+          <div class="loja-layout">
+            <aside class="filtros">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <h3 style="font-size:16px;font-weight:800;">Filtros</h3>
+                <button type="button" onclick="estadoFiltro={categoria:'Todos',faixa:'all',marca:'Todos',ordem:'relevantes',busca:''};render();" style="background:none;border:none;color:var(--azul-tech);font-size:12px;font-weight:700;cursor:pointer;">Limpar</button>
+              </div>
+              <div class="filtro-grupo"><h4>Categorias</h4>${cats.map((c) => `<label><input type="radio" name="fcat" ${estadoFiltro.categoria===c?'checked':''} onchange="estadoFiltro.categoria='${c}';render();" /> ${c}</label>`).join('')}</div>
+              <div class="filtro-grupo">
+                <h4>Faixa de Preço</h4>
+                <label><input type="radio" name="ffaixa" ${estadoFiltro.faixa==='all'?'checked':''} onchange="estadoFiltro.faixa='all';render();" /> Todos</label>
+                <label><input type="radio" name="ffaixa" ${estadoFiltro.faixa==='ate300'?'checked':''} onchange="estadoFiltro.faixa='ate300';render();" /> Até R$ 300</label>
+                <label><input type="radio" name="ffaixa" ${estadoFiltro.faixa==='300a1500'?'checked':''} onchange="estadoFiltro.faixa='300a1500';render();" /> R$ 300 a R$ 1.500</label>
+                <label><input type="radio" name="ffaixa" ${estadoFiltro.faixa==='acima1500'?'checked':''} onchange="estadoFiltro.faixa='acima1500';render();" /> Acima de R$ 1.500</label>
+              </div>
+              <div class="filtro-grupo"><h4>Marca</h4>${marcas.map((m) => `<label><input type="radio" name="fmarca" ${estadoFiltro.marca===m?'checked':''} onchange="estadoFiltro.marca='${m}';render();" /> ${m}</label>`).join('')}</div>
+            </aside>
+            <div><div class="grid grid-3">${lista.length ? lista.map(cardProdutoHTML).join('') : '<div class="card-box">Nenhum produto encontrado para o filtro selecionado.</div>'}</div></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderProdutoDetalhe() {
+      const p = PRODUTOS.find((item) => item.id === produtoSelecionadoId) || PRODUTOS[0];
+      const economia = Math.max(0, p.precoAntigo - p.preco);
+      const galeriaHtml = p.imagem ? `<div class="galeria has-photo"><img data-product-id="${p.id}" alt="${p.nome.replace(/"/g, '&quot;')}" /></div>` : `<div class="galeria">${p.categoria} — ${p.marca}</div>`;
+      const descricaoTexto = p.descricao || 'Linha selecionada pela Beagle Ice para alta performance diária, durabilidade estrutural e suporte completo.';
+      const specsLista = (p.specs && p.specs.length) ? p.specs : ['Garantia: 12 meses contra defeitos de fabricação'];
+
+      return `
+        <div class="container page-section">
+          <div style="font-size:12px;color:var(--texto-muted);margin-bottom:14px;">Home &rsaquo; ${p.categoria} &rsaquo; ${p.nome}</div>
+          <div class="produto-detalhe">
+            ${galeriaHtml}
+            <div class="card-box detalhe-info">
+              <span class="badge">${p.tag} OFF</span>
+              <h1 style="font-size:26px;font-weight:800;">${p.nome}</h1>
+              <div class="estrelas">${p.aval} | ${p.vendidos} vendidos este mês | Marca: ${p.marca}</div>
+              <div class="preco-antigo">${formatBRL(p.precoAntigo)}</div>
+              <div class="preco" style="font-size:30px;">${formatBRL(p.preco)}</div>
+              <div class="parcelas">${p.parcelas}</div>
+              <p style="font-size:13px;color:var(--laranja-oferta);font-weight:700;">Economize ${formatBRL(economia)} — oferta por tempo limitado</p>
+              <ul class="beneficios-lista">
+                <li>Frete grátis acima de R$ 299</li>
+                <li>Garantia oficial de 12 meses</li>
+                <li>Compra segura com nota fiscal</li>
+                <li>Parcelamento em até 12x sem juros</li>
+                <li>Produto lacrado de fábrica</li>
+              </ul>
+              <div class="detalhe-cta">
+                <button type="button" class="btn btn-primary" onclick="addCarrinhoById(${p.id})">Adicionar ao Carrinho</button>
+                <a class="btn btn-green" href="https://wa.me/5541988343733" target="_blank" rel="noopener noreferrer">Comprar no WhatsApp</a>
+              </div>
+              <p style="font-size:12px;color:var(--texto-muted);">Pagamento seguro: Cartão, PIX, Boleto e PicPay</p>
+            </div>
+          </div>
+          <div class="card-box" style="margin-top:24px;">
+            <h2 style="font-size:18px;font-weight:800;margin-bottom:10px;">Descrição e Especificações Técnicas</h2>
+            <p style="font-size:14px;color:var(--texto-muted);line-height:1.65;">${descricaoTexto}</p>
+            <ul class="beneficios-lista">${specsLista.map((item) => `<li>${item}</li>`).join('')}</ul>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCategorias() {
+      const lista = [
+        ['Celulares e Smartphones', 'Celulares', 'Aparelhos 5G, Galaxy A17 com IA, Moto G06 e alta autonomia.'],
+        ['Games & Consoles', 'Games & Consoles', 'GTA VI, Gran Turismo 7, Spider-Man, Red Dead, DualShock e HD Xbox 360.'],
+        ['Móveis', 'Móveis', 'Cozinhas moduladas Siena e Emilly Pop para otimizar espaços.'],
+        ['Streaming & TV', 'Streaming & TV', 'Roku Streaming Stick 2025 e TV Box Stick Smart 4K HDMI.'],
+        ['TVs e Smart TVs', 'TVs', 'Painéis HD e 4K HDR com Android TV e conectividade.'],
+        ['Projetores Smart', 'Projetores', 'Mini projetores portáteis Android 11, Wi-Fi 6 e cinema até 150".'],
+        ['Casa & Utilidades', 'Casa & Utilidades', 'Geladeira Brastemp, micro-ondas Midea, ventilador de teto, relógio e controle universal.'],
+        ['Eletrônicos', 'Eletrônicos', 'Adaptador Bluetooth 5.0 USB e acessórios de conectividade.'],
+        ['Segurança & RFID', 'Seguranca & RFID', 'Leitores, duplicadores e ferramentas de pesquisa RFID.'],
+        ['Áudio & Retrô', 'Áudio & Retrô', 'Rádio Retrô Bluetooth KA-1088, fones TWS e headsets.'],
+        ['Smartwatches, Carregadores e Notebooks', 'Notebooks', 'Smartwatch HW8 Pro, carregador 68W e notebooks corporativos.']
+      ];
+      return `
+        <div class="container page-section">
+          <h1 class="section-title" style="margin-bottom:18px;">Categorias</h1>
+          <div class="grid grid-3">
+            ${lista.map(([titulo, cat, desc]) => `
+              <div class="card-box">
+                <span class="cat-card ic" style="display:inline-block;margin-bottom:10px;">${cat.toUpperCase()}</span>
+                <h2 style="font-size:18px;font-weight:800;">${titulo}</h2>
+                <p style="font-size:13px;color:var(--texto-muted);margin:8px 0 14px;">${desc}</p>
+                <button type="button" class="btn btn-blue" onclick="filtrarPorCategoria('${cat}')">Ver produtos</button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCarrinho() {
+      const itens = getCarrinho();
+      const subtotal = itens.reduce((acc, item) => acc + item.preco * item.qtd, 0);
+      const descontoPix = subtotal * 0.05;
+      const total = subtotal - descontoPix;
+
+      return `
+        <div class="container page-section">
+          <h1 class="section-title" style="margin-bottom:18px;">Meu Carrinho</h1>
+          <div class="carrinho-layout">
+            <div id="lista-carrinho">
+              ${itens.length === 0 ? `
+                <div class="card-box" style="text-align:center;padding:36px;">
+                  <h2 style="font-size:20px;font-weight:800;">Seu carrinho está vazio</h2>
+                  <p style="font-size:14px;color:var(--texto-muted);margin:8px 0 18px;">Adicione celulares, games, eletrodomésticos, móveis ou acessórios para calcular o desconto PIX.</p>
+                  <button type="button" class="btn btn-blue" onclick="navigate('produtos.html')">Ver Produtos</button>
+                </div>
+              ` : itens.map((item, i) => `
+                <div class="carrinho-item">
+                  <div class="info"><strong>${item.nome}</strong><div style="font-size:13px;color:var(--texto-muted);">Qtd: ${item.qtd} x ${formatBRL(item.preco)}</div></div>
+                  <div style="display:flex;align-items:center;gap:12px;"><strong>${formatBRL(item.preco * item.qtd)}</strong><button type="button" class="btn btn-outline" style="padding:7px 12px;font-size:12px;" onclick="removerItemCarrinho(${i})">Remover</button></div>
+                </div>
+              `).join('')}
+            </div>
+            <aside class="resumo">
+              <h2 style="font-size:18px;font-weight:800;margin-bottom:10px;">Resumo do Pedido</h2>
+              <div class="linha"><span>Subtotal</span><span>${formatBRL(subtotal)}</span></div>
+              <div class="linha"><span>Frete</span><span>Grátis</span></div>
+              <div class="linha"><span>Desconto PIX (5%)</span><span style="color:#137A3A;font-weight:700;">-${formatBRL(descontoPix)}</span></div>
+              <div class="linha total"><span>Total</span><span>${formatBRL(total)}</span></div>
+              <a class="btn btn-green btn-full" style="margin-top:14px;" href="https://wa.me/5541988343733" target="_blank" rel="noopener noreferrer">Finalizar pelo WhatsApp</a>
+              <button type="button" class="btn btn-outline btn-full" style="margin-top:10px;" onclick="navigate('produtos.html')">Continuar Comprando</button>
+            </aside>
+          </div>
+        </div>
+      `;
+    }
+
+    function removerItemCarrinho(index) { const itens = getCarrinho(); itens.splice(index, 1); setCarrinho(itens); render(); }
+
+    function renderConta() {
+      const u = window.BeagleAuth.usuarioAtual() || { nome: '-', email: '-', id: '-' };
+      return `
+        <div class="container page-section">
+          <h1 class="section-title" style="margin-bottom:18px;">Minha Conta</h1>
+          <div class="loja-layout">
+            <div class="card-box">
+              <h2 style="font-size:18px;font-weight:800;margin-bottom:12px;">Meus Dados</h2>
+              <div class="campo"><label>Nome</label><input type="text" readonly value="${u.nome}" /></div>
+              <div class="campo"><label>E-mail</label><input type="text" readonly value="${u.email}" /></div>
+              <div class="campo"><label>ID da conta</label><input type="text" readonly value="${u.id}" /></div>
+              <button id="btn-sair2" type="button" class="btn btn-outline btn-full" style="margin-top:8px;">Sair da Conta</button>
+            </div>
+            <div class="card-box">
+              <h2 style="font-size:18px;font-weight:800;margin-bottom:12px;">Meus Pedidos</h2>
+              <p style="font-size:14px;color:var(--texto-muted);margin-bottom:16px;">Nenhum pedido ainda.</p>
+              <button type="button" class="btn btn-blue" onclick="navigate('produtos.html')">Ver Produtos</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSobre() {
+      return `
+        <div class="container page-section">
+          <h1 class="section-title">Sobre a Beagle Ice</h1>
+          <p style="margin-top:10px;max-width:780px;color:var(--texto-muted);">A Beagle Ice nasceu com o objetivo de conectar consumidores e empresas a celulares, eletrônicos, games, móveis e acessórios de procedência garantida.</p>
+          <div class="grid grid-3" style="margin-top:20px;">
+            <div class="card-box"><h3>Missão</h3><p style="font-size:13px;color:var(--texto-muted);margin-top:6px;">Entregar tecnologia, games e mobiliário com preço justo, transparência e agilidade.</p></div>
+            <div class="card-box"><h3>Visão</h3><p style="font-size:13px;color:var(--texto-muted);margin-top:6px;">Ser referência nacional em confiança digital e atendimento corporativo.</p></div>
+            <div class="card-box"><h3>Valores</h3><p style="font-size:13px;color:var(--texto-muted);margin-top:6px;">Conformidade fiscal, garantia real, segurança de dados e clareza.</p></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderContato() {
+      return `
+        <div class="container page-section">
+          <h1 class="section-title" style="margin-bottom:18px;">Fale Conosco</h1>
+          <div class="carrinho-layout">
+            <div class="card-box">
+              <h2 style="font-size:18px;font-weight:800;margin-bottom:10px;">Canais Oficiais</h2>
+              <ul class="beneficios-lista">
+                <li>WhatsApp: (41) 98834-3733</li>
+                <li>E-mail: contato@beagleice.com.br</li>
+                <li>Telefone: (41) 98834-3733</li>
+                <li>Endereço: Rua Barão de Antonina — CEP 80510-020</li>
+                <li>Horário: Segunda a sexta, 8h às 19h</li>
+              </ul>
+            </div>
+            <form id="form-contato" class="form-box" onsubmit="event.preventDefault();showToast('Mensagem enviada. Responderemos em breve.');this.reset();">
+              <div class="campo"><label>Nome</label><input type="text" required /></div>
+              <div class="campo"><label>WhatsApp</label><input type="text" required placeholder="(41) 98834-3733" /></div>
+              <div class="campo"><label>E-mail</label><input type="email" required /></div>
+              <div class="campo"><label>Assunto</label><select><option>Orçamento / Compras</option><option>Pedido Corporativo (CNPJ)</option><option>Garantia e Suporte</option></select></div>
+              <div class="campo"><label>Mensagem</label><textarea rows="4" required></textarea></div>
+              <button type="submit" class="btn btn-blue">Enviar Mensagem</button>
+            </form>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderFaq() {
+      const items = [
+        ['Como comprar na Beagle Ice?', 'Faça login, adicione os produtos ao carrinho e finalize pelo PIX com 5% de desconto ou pelo WhatsApp.'],
+        ['Qual o prazo de entrega?', 'O prazo varia conforme o CEP e modalidade, com despacho ágil após confirmação do pagamento.'],
+        ['Os produtos são originais?', 'Sim. Todos os itens possuem procedência verificada e nota fiscal.'],
+        ['Quais são as formas de pagamento?', 'Aceitamos PIX (5% de desconto), cartão de crédito em até 12x, boleto e PicPay.'],
+        ['Como funciona a garantia?', 'Garantia de 12 meses contra defeitos de fabricação.']
+      ];
+      return `
+        <div class="container page-section">
+          <h1 class="section-title" style="margin-bottom:18px;">Perguntas Frequentes</h1>
+          ${items.map(([q, a]) => `
+            <div class="faq-item">
+              <button type="button" class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>${q}</span><span>+</span></button>
+              <div class="faq-a">${a}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderBlog() {
+      const posts = [
+        ['Galaxy A17 com IA vs Galaxy A54', 'Comparativo objetivo de tela Super AMOLED, recursos Gemini e custo-benefício.'],
+        ['GTA VI, GT7 e Red Dead: guia de games PS4/PS5', 'O que esperar dos lançamentos e clássicos em mídia física.'],
+        ['Cozinha Siena vs Emilly Pop', 'Como escolher a cozinha modulada ideal para o seu espaço.']
+      ];
+      return `
+        <div class="container page-section">
+          <h1 class="section-title" style="margin-bottom:18px;">Blog da Beagle Ice</h1>
+          <div class="grid grid-3">
+            ${posts.map(([t, r]) => `
+              <article class="card-box">
+                <h2 style="font-size:17px;font-weight:800;">${t}</h2>
+                <p style="font-size:13px;color:var(--texto-muted);margin:8px 0 14px;">${r}</p>
+                <button type="button" class="btn btn-outline" onclick="showToast('Artigo completo em breve na central editorial.')">Ler Artigo</button>
+              </article>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLegal(titulo, secoes) {
+      return `
+        <div class="container page-section">
+          <div class="card-box">
+            <h1 class="section-title" style="margin-bottom:14px;">${titulo}</h1>
+            ${secoes.map(([h, p]) => `<h2 style="font-size:16px;font-weight:700;margin-top:14px;color:var(--azul-tech);">${h}</h2><p style="font-size:14px;color:var(--texto-muted);margin-top:4px;">${p}</p>`).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function render404() {
+      return `
+        <div class="container page-section" style="text-align:center;padding:70px 16px;">
+          <div class="card-box" style="max-width:480px;margin:0 auto;">
+            <h1 style="font-size:56px;font-weight:800;color:var(--azul-tech);">404</h1>
+            <p style="font-size:16px;color:var(--texto-muted);margin:10px 0 20px;">Página não encontrada.</p>
+            <button type="button" class="btn btn-blue" onclick="navigate('index.html')">Voltar para a Home</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function render() {
+      const ok = window.BeagleAuth.proteger();
+      const route = ok ? (window.__currentRoute || (location.hash || '#index.html').replace(/^#/, '') || 'index.html') : 'login.html';
+      const view = document.getElementById('app-view');
+
+      document.querySelectorAll('.nav-link[data-route]').forEach((btn) => { btn.classList.toggle('active', btn.dataset.route === route); });
+
+      const legalPriv = [['Quem somos', 'Beagle Ice — CPF 106.800.239-50, Rua Barão de Antonina — CEP 80510-020.'], ['Dados coletados', 'Nome, e-mail e histórico local de navegação/carrinho.'], ['Direitos LGPD', 'Acesso, correção, portabilidade e exclusão mediante solicitação.'], ['Contato', 'contato@beagleice.com.br']];
+      const legalTermos = [['Aceitação', 'Ao navegar na Beagle Ice você concorda com estes termos.'], ['Produtos e preços', 'Sujeitos a disponibilidade de estoque e promoções temporárias.'], ['Foro', 'Comarca de São Paulo - SP.']];
+      const legalTrocas = [['Compromisso', 'Trocas e devoluções simples e transparentes.'], ['Prazo para solicitar (2 horas)', 'Divergências imediatas podem ser sinalizadas em até 2 horas após o recebimento.'], ['Condições', 'Produto lacrado ou com todos os acessórios e nota fiscal.']];
+
+      switch (route) {
+        case 'login.html': view.innerHTML = renderLogin(); break;
+        case 'index.html': view.innerHTML = renderHome(); break;
+        case 'produtos.html': view.innerHTML = renderProdutos(); break;
+        case 'produto.html': view.innerHTML = renderProdutoDetalhe(); break;
+        case 'categorias.html': view.innerHTML = renderCategorias(); break;
+        case 'carrinho.html': view.innerHTML = renderCarrinho(); break;
+        case 'conta.html': view.innerHTML = renderConta(); break;
+        case 'sobre.html': view.innerHTML = renderSobre(); break;
+        case 'contato.html': view.innerHTML = renderContato(); break;
+        case 'faq.html': view.innerHTML = renderFaq(); break;
+        case 'blog.html': view.innerHTML = renderBlog(); break;
+        case 'privacidade.html': view.innerHTML = renderLegal('Política de Privacidade', legalPriv); break;
+        case 'termos.html': view.innerHTML = renderLegal('Termos de Uso', legalTermos); break;
+        case 'trocas.html': view.innerHTML = renderLegal('Trocas e Devoluções', legalTrocas); break;
+        default: view.innerHTML = render404(); break;
+      }
+
+      applyProductMedia();
+      window.BeagleAuth.injetarUsuarioNoHeader();
+      updateCartCount();
+    }
+
+    function toggleStructureModal(open) { document.getElementById('structure-modal').classList.toggle('open', open); }
+
+    function copySitemap() {
+      const xml = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.beagleice.com.br/</loc><priority>1.0</priority></url><url><loc>https://www.beagleice.com.br/produtos.html</loc><priority>0.9</priority></url><url><loc>https://www.beagleice.com.br/categorias.html</loc><priority>0.8</priority></url></urlset>';
+      const ta = document.createElement('textarea');
+      ta.value = xml;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('sitemap.xml copiado para a área de transferência.');
+    }
+
+    function downloadManifest() {
+      const content = 'User-agent: *\nAllow: /\nSitemap: https://www.beagleice.com.br/sitemap.xml\n';
+      const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'robots.txt';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('robots.txt baixado.');
+    }
+
+    window.addEventListener('hashchange', render);
+    window.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.ano').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
+      const initial = (location.hash || '').replace(/^#/, '');
+      window.__currentRoute = initial || 'index.html';
+      render();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Beagle Ice</title>
+  <defs>
+    <linearGradient id="bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1688C7"/>
+      <stop offset="1" stop-color="#064A82"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 2.5 55.5 16v32L32 61.5 8.5 48V16L32 2.5Z" fill="url(#bg)"/>
+  <path d="M32 2.5 55.5 16 32 29.5 8.5 16 32 2.5Z" fill="#42D8F5" fill-opacity=".38"/>
+  <path d="M32 29.5 55.5 16v32L32 61.5V29.5Z" fill="#053B67" fill-opacity=".18"/>
+  <path d="M20 16h14.5c8.2 0 13.5 4.1 13.5 10.5 0 4-2.1 7-5.8 8.7 5 1.5 7.8 5.2 7.8 10.3C50 53.2 44 58 35 58H20V16Zm10 8v9h4.2c3.5 0 5.3-1.5 5.3-4.6 0-3-1.9-4.4-5.4-4.4H30Zm0 16.5V50h5.2c4.2 0 6.3-1.6 6.3-4.8 0-3.1-2.1-4.7-6.5-4.7H30Z" fill="#fff"/>
+  <path d="M45.5 15.5 49 21l-3.5 5.5L42 21l3.5-5.5Z" fill="#FF7A00"/>
+  <path d="M45.5 19.5 47 21l-1.5 1.5L44 21l1.5-1.5Z" fill="#fff"/>
+</svg>

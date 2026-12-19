@@ -1,0 +1,9 @@
+{
+  "name": "Beagle Ice",
+  "short_name": "Beagle Ice",
+  "description": "Tecnologia e acessórios",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F6F8",
+  "theme_color": "#0A4D8C"
+}
