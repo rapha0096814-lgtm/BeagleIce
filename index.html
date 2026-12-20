@@ -101,8 +101,24 @@
     .user-avatar { width: 26px; height: 26px; border-radius: 50%; background: var(--azul-tech); color: var(--branco); display: grid; place-items: center; font-weight: 700; font-size: 12px; }
 
     .nav-cat { background: var(--azul-tech); color: var(--branco); }
-    .nav-cat-inner { display: flex; align-items: center; flex-direction: row; gap: 2px; height: 44px; overflow-x: auto; padding: 4px 0 6px; }
-    .nav-link { background: transparent; border: none; color: rgba(255,255,255,0.92); font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap; transition: background 0.15s ease; }
+    .nav-cat-inner {
+      display: flex;
+      align-items: center;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      gap: 4px;
+      height: 44px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 4px 0;
+      scrollbar-width: none;
+    }
+    .nav-cat-inner::-webkit-scrollbar { display: none; }
+    .nav-link {
+      background: transparent; border: none; color: rgba(255,255,255,0.92); font-size: 13px; font-weight: 500;
+      padding: 6px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap; flex: 0 0 auto;
+      transition: background 0.15s ease;
+    }
     .nav-link:hover, .nav-link.active { background: rgba(255,255,255,0.18); color: var(--branco); font-weight: 600; }
 
     .hero {
@@ -243,8 +259,39 @@
     }
     @media (max-width: 768px) {
       .loja-layout, .grid-3, .selos-grid { grid-template-columns: 1fr; }
-      .nav-cat-inner { height: auto; max-height: 58vh; align-items: stretch; flex-direction: column; }
-      .nav-link { padding: 7px 9px; font-size: 12px; }
+      .topbar { padding: 6px 10px; font-size: 11px; }
+      .header-main { gap: 8px; padding: 8px 0; }
+      .logo-svg { width: 32px; height: 32px; }
+      .logo-wordmark-top { font-size: 17px; }
+      .logo-tagline { display: none; }
+      .busca { min-width: 100%; order: 3; }
+      .busca input { padding: 8px 12px; font-size: 13px; }
+      .ico-btn { padding: 7px 10px; font-size: 12px; }
+      .nav-cat { display: block !important; background: var(--azul-tech) !important; }
+      .nav-cat-inner {
+        height: 40px !important;
+        max-height: 40px !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        gap: 6px !important;
+        padding: 0 10px !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .nav-cat-inner::-webkit-scrollbar { display: none; }
+      .nav-cat-inner .nav-link {
+        width: auto !important;
+        flex: 0 0 auto !important;
+        white-space: nowrap !important;
+        padding: 6px 10px !important;
+        font-size: 12px !important;
+      }
+      .hero { margin: 12px auto; }
+      .hero-content { padding: 24px 18px; gap: 14px; }
+      .hero p { font-size: 13px; }
     }
   </style>
 </head>
