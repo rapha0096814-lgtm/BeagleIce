@@ -578,3 +578,38 @@ pre.tree { margin: 14px 0; overflow-x: auto; border-radius: 10px; background: va
   .footer-grid { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; }
 }
+@media (max-width: 768px) {
+  .nav-cat {
+    display: block !important;
+    background: var(--azul-tech, #0A4D8C) !important;
+  }
+
+  .nav-cat-inner {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    height: 40px !important;
+    max-height: 40px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    gap: 6px !important;
+    padding: 0 10px !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .nav-cat-inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-cat-inner .nav-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    width: auto !important;
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    padding: 6px 10px !important;
+    font-size: 12px !important;
+  }
+}
