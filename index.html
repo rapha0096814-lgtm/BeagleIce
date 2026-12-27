@@ -599,7 +599,7 @@
       },
       {
         id: 19, nome: 'Celular Samsung Galaxy A17 Com IA 256GB 8GB RAM 50MP Azul', categoria: 'Celulares', marca: 'Samsung',
-        precoAntigo: 1899, preco: 1500, parcelas: '12x R$ 125,00', tag: 'IA', novo: true, vendidos: 615, aval: '4.9',
+        precoAntigo: 1899, preco: 750, parcelas: '12x R$ 62,50', tag: 'IA', novo: true, vendidos: 615, aval: '4.9',
         imagem: 'img/Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul.webp',
         descricao: 'Galaxy A17 com IA integrada (Gemini e Circule para Pesquisar), 256GB, 8GB RAM + RAM Plus, câmera tripla de 50MP com OIS, tela Super AMOLED de 6,7", NFC, IP54, bateria de 5.000mAh e Dual Chip.',
         specs: ['Tela Super AMOLED de 6,7" FHD+', 'Helio G99 Octa-Core, Android 15', 'Samsung Knox Vault, NFC e IP54', 'Bateria de 5.000mAh']
@@ -1735,37 +1735,49 @@
     }
 
     function render() {
-      const ok = window.BeagleAuth.proteger();
-      const route = ok ? (window.__currentRoute || (location.hash || '#index.html').replace(/^#/, '') || 'index.html') : 'login.html';
       const view = document.getElementById('app-view');
+      if (!view) return;
 
-      document.querySelectorAll('.nav-link[data-route]').forEach((btn) => { btn.classList.toggle('active', btn.dataset.route === route); });
+      try {
+        const ok = window.BeagleAuth.proteger();
+        const rawHash = (location.hash || '').replace(/^#/, '');
+        const route = ok ? (rawHash || window.__currentRoute || 'index.html') : 'login.html';
+        window.__currentRoute = route;
 
-      const legalPriv = [['Quem somos', 'Beagle Ice — CPF 106.800.239-50, Rua Barão de Antonina — CEP 80510-020.'], ['Dados coletados', 'Nome, e-mail e histórico local de navegação/carrinho.'], ['Direitos LGPD', 'Acesso, correção, portabilidade e exclusão mediante solicitação.'], ['Contato', 'contato@beagleice.com.br']];
-      const legalTermos = [['Aceitação', 'Ao navegar na Beagle Ice você concorda com estes termos.'], ['Produtos e preços', 'Sujeitos a disponibilidade de estoque e promoções temporárias.'], ['Foro', 'Comarca de São Paulo - SP.']];
-      const legalTrocas = [['Compromisso', 'Trocas e devoluções simples e transparentes.'], ['Prazo para solicitar (2 horas)', 'Divergências imediatas podem ser sinalizadas em até 2 horas após o recebimento.'], ['Condições', 'Produto lacrado ou com todos os acessórios e nota fiscal.']];
+        document.querySelectorAll('.nav-link[data-route]').forEach((btn) => { btn.classList.toggle('active', btn.dataset.route === route); });
 
-      switch (route) {
-        case 'login.html': view.innerHTML = renderLogin(); break;
-        case 'index.html': view.innerHTML = renderHome(); break;
-        case 'produtos.html': view.innerHTML = renderProdutos(); break;
-        case 'produto.html': view.innerHTML = renderProdutoDetalhe(); break;
-        case 'categorias.html': view.innerHTML = renderCategorias(); break;
-        case 'carrinho.html': view.innerHTML = renderCarrinho(); break;
-        case 'conta.html': view.innerHTML = renderConta(); break;
-        case 'sobre.html': view.innerHTML = renderSobre(); break;
-        case 'contato.html': view.innerHTML = renderContato(); break;
-        case 'faq.html': view.innerHTML = renderFaq(); break;
-        case 'blog.html': view.innerHTML = renderBlog(); break;
-        case 'privacidade.html': view.innerHTML = renderLegal('Política de Privacidade', legalPriv); break;
-        case 'termos.html': view.innerHTML = renderLegal('Termos de Uso', legalTermos); break;
-        case 'trocas.html': view.innerHTML = renderLegal('Trocas e Devoluções', legalTrocas); break;
-        default: view.innerHTML = render404(); break;
+        const legalPriv = [['Quem somos', 'Beagle Ice — CPF 106.800.239-50, Rua Barão de Antonina — CEP 80510-020.'], ['Dados coletados', 'Nome, e-mail e histórico local de navegação/carrinho.'], ['Direitos LGPD', 'Acesso, correção, portabilidade e exclusão mediante solicitação.'], ['Contato', 'contato@beagleice.com.br']];
+        const legalTermos = [['Aceitação', 'Ao navegar na Beagle Ice você concorda com estes termos.'], ['Produtos e preços', 'Sujeitos a disponibilidade de estoque e promoções temporárias.'], ['Foro', 'Comarca de São Paulo - SP.']];
+        const legalTrocas = [['Compromisso', 'Trocas e devoluções simples e transparentes.'], ['Prazo para solicitar (2 horas)', 'Divergências imediatas podem ser sinalizadas em até 2 horas após o recebimento.'], ['Condições', 'Produto lacrado ou com todos os acessórios e nota fiscal.']];
+
+        switch (route) {
+          case 'login.html': view.innerHTML = renderLogin(); break;
+          case 'index.html': view.innerHTML = renderHome(); break;
+          case 'produtos.html': view.innerHTML = renderProdutos(); break;
+          case 'produto.html': view.innerHTML = renderProdutoDetalhe(); break;
+          case 'categorias.html': view.innerHTML = renderCategorias(); break;
+          case 'carrinho.html': view.innerHTML = renderCarrinho(); break;
+          case 'conta.html': view.innerHTML = renderConta(); break;
+          case 'sobre.html': view.innerHTML = renderSobre(); break;
+          case 'contato.html': view.innerHTML = renderContato(); break;
+          case 'faq.html': view.innerHTML = renderFaq(); break;
+          case 'blog.html': view.innerHTML = renderBlog(); break;
+          case 'privacidade.html': view.innerHTML = renderLegal('Política de Privacidade', legalPriv); break;
+          case 'termos.html': view.innerHTML = renderLegal('Termos de Uso', legalTermos); break;
+          case 'trocas.html': view.innerHTML = renderLegal('Trocas e Devoluções', legalTrocas); break;
+          default: view.innerHTML = render404(); break;
+        }
+
+        applyProductMedia();
+        window.BeagleAuth.injetarUsuarioNoHeader();
+        updateCartCount();
+      } catch (err) {
+        console.error('Erro ao renderizar rota:', err);
+        view.innerHTML = renderHome();
+        applyProductMedia();
+        window.BeagleAuth.injetarUsuarioNoHeader();
+        updateCartCount();
       }
-
-      applyProductMedia();
-      window.BeagleAuth.injetarUsuarioNoHeader();
-      updateCartCount();
     }
 
     function toggleStructureModal(open) { document.getElementById('structure-modal').classList.toggle('open', open); }
@@ -1803,3 +1815,4 @@
   </script>
 </body>
 </html>
+```[cite: 1]
