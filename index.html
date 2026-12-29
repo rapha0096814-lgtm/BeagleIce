@@ -436,7 +436,7 @@
         <div>
           <h4>Contato</h4>
           <ul>
-            <li>Rua Barão de Antonina — CEP 80510-020</li>
+            <li>Rua Manoel Ribas — CEP 80510-020</li>
             <li>(41) 98834-3733</li>
             <li>contato@beagleice.com.br</li>
             <li>CPF 106.800.239-50</li>
@@ -596,13 +596,6 @@
         imagem: 'img/Roku Streaming.webp',
         descricao: 'Transforma sua TV em smart via HDMI com acesso rápido a Netflix, YouTube, Globoplay, HBO Max, Prime Video e canais de TV ao vivo. Controle remoto com comando de voz e pilhas AAA incluídas.',
         specs: ['Conexão direta na entrada HDMI', 'Controle remoto por voz com ajuste de volume', 'Integração com Alexa, Google Assistant, Siri e AirPlay']
-      },
-      {
-        id: 19, nome: 'Celular Samsung Galaxy A17 Com IA 256GB 8GB RAM 50MP Azul', categoria: 'Celulares', marca: 'Samsung',
-        precoAntigo: 1899, preco: 750, parcelas: '12x R$ 62,50', tag: 'IA', novo: true, vendidos: 615, aval: '4.9',
-        imagem: 'img/Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul.webp',
-        descricao: 'Galaxy A17 com IA integrada (Gemini e Circule para Pesquisar), 256GB, 8GB RAM + RAM Plus, câmera tripla de 50MP com OIS, tela Super AMOLED de 6,7", NFC, IP54, bateria de 5.000mAh e Dual Chip.',
-        specs: ['Tela Super AMOLED de 6,7" FHD+', 'Helio G99 Octa-Core, Android 15', 'Samsung Knox Vault, NFC e IP54', 'Bateria de 5.000mAh']
       },
       {
         id: 20, nome: 'TV Box Stick Smart 4K Compatível com HDMI Android Wi-Fi Portátil Com Controle', categoria: 'Streaming & TV', marca: 'SmartStick',
@@ -1049,6 +1042,15 @@
         imagem: 'img/Suporte Universal De Celular Mesa Escritório Portatil Ajuste.webp',
         descricao: 'Suporte universal portátil para celular com ajuste de ângulo para mesa e escritório.',
         specs: ['Universal e portátil', 'Ângulo ajustável']
+      },
+      {
+        id: 72,
+        nome: 'Sony PlayStation 4 Pro CUH-71 1TB Standard Preto - Excelente (Recondicionado)',
+        categoria: 'Games & Consoles', marca: 'Sony',
+        precoAntigo: 1490, preco: 900, parcelas: '12x R$ 75,00', tag: '-40%', novo: true, vendidos: 42, aval: '4.9',
+        imagem: 'img/Gemini_Generated_Image (1).jpeg',
+        descricao: 'Console Sony PlayStation 4 Pro (modelo CUH-71) com 1TB de armazenamento na cor preta, revisado e testado em excelente estado de conservação (recondicionado), ideal para jogos em 4K dinâmico e HDR.',
+        specs: ['Modelo: CUH-71 Standard Preto (Recondicionado - Excelente)', 'Armazenamento interno: 1TB', 'Suporte a resolução 4K e tecnologia HDR', 'Garantia de 12 meses e nota fiscal']
       }
     ];
 
@@ -1341,11 +1343,11 @@
 
     function renderHome() {
       const novidadesDestaques = [37, 34, 31, 36].map((id) => PRODUTOS.find((p) => p.id === id)).filter(Boolean);
-      const maisVendidos = [19, 18, 38, 42].map((id) => PRODUTOS.find((p) => p.id === id)).filter(Boolean);
+      const maisVendidos = [72, 18, 38, 42].map((id) => PRODUTOS.find((p) => p.id === id)).filter(Boolean);
 
       const categorias = [
-        { ic: 'CEL', nome: 'Celulares', desc: 'Galaxy A17 IA, Moto G06' },
-        { ic: 'GAM', nome: 'Games & Consoles', desc: 'GTA VI, GT7, PS4 e Xbox 360' },
+        { ic: 'CEL', nome: 'Celulares', desc: 'Moto G06 e smartphones 5G' },
+        { ic: 'GAM', nome: 'Games & Consoles', desc: 'PS4 Pro, GTA VI, GT7 e Xbox 360' },
         { ic: 'MOV', nome: 'Móveis', desc: 'Cozinhas Siena e Emilly Pop' },
         { ic: 'STR', nome: 'Streaming & TV', desc: 'Roku Stick e TV Box 4K' },
         { ic: 'TVS', nome: 'TVs', desc: 'Smart TVs HD e 4K' },
@@ -1413,7 +1415,7 @@
             <div class="section-head" style="margin-top:34px;"><h2 class="section-title">Quem Compra, Aprova</h2></div>
             <div class="grid grid-3">
               <div class="depo"><div class="estrelas">5.0</div><p style="font-size:14px;margin-top:8px;">Entrega antes do prazo, aparelho lacrado e nota fiscal emitida no mesmo dia.</p><div class="autor"><span class="avatar">JP</span><div><strong>João Pedro</strong><div style="font-size:12px;color:var(--texto-muted);">São Paulo / SP</div></div></div></div>
-              <div class="depo"><div class="estrelas">5.0</div><p style="font-size:14px;margin-top:8px;">Comprei o Galaxy A17 e o Roku Streaming Stick. Desempenho excelente e envio rápido.</p><div class="autor"><span class="avatar">AC</span><div><strong>Ana Clara</strong><div style="font-size:12px;color:var(--texto-muted);">Rio de Janeiro / RJ</div></div></div></div>
+              <div class="depo"><div class="estrelas">5.0</div><p style="font-size:14px;margin-top:8px;">Comprei o PlayStation 4 Pro e o Roku Streaming Stick. Desempenho excelente e envio rápido.</p><div class="autor"><span class="avatar">AC</span><div><strong>Ana Clara</strong><div style="font-size:12px;color:var(--texto-muted);">Rio de Janeiro / RJ</div></div></div></div>
               <div class="depo"><div class="estrelas">5.0</div><p style="font-size:14px;margin-top:8px;">Atendimento objetivo pelo WhatsApp e desconto real no PIX. Recomendo a Beagle Ice.</p><div class="autor"><span class="avatar">MS</span><div><strong>Marcos Silva</strong><div style="font-size:12px;color:var(--texto-muted);">Curitiba / PR</div></div></div></div>
             </div>
 
@@ -1514,7 +1516,7 @@
                 <li>Garantia oficial de 12 meses</li>
                 <li>Compra segura com nota fiscal</li>
                 <li>Parcelamento em até 12x sem juros</li>
-                <li>Produto lacrado de fábrica</li>
+                <li>Procedência verificada</li>
               </ul>
               <div class="detalhe-cta">
                 <button type="button" class="btn btn-primary" onclick="addCarrinhoById(${p.id})">Adicionar ao Carrinho</button>
@@ -1534,8 +1536,8 @@
 
     function renderCategorias() {
       const lista = [
-        ['Celulares e Smartphones', 'Celulares', 'Aparelhos 5G, Galaxy A17 com IA, Moto G06 e alta autonomia.'],
-        ['Games & Consoles', 'Games & Consoles', 'GTA VI, Gran Turismo 7, Spider-Man, Red Dead, DualShock e HD Xbox 360.'],
+        ['Celulares e Smartphones', 'Celulares', 'Aparelhos 5G, Moto G06 e alta autonomia.'],
+        ['Games & Consoles', 'Games & Consoles', 'PS4 Pro, GTA VI, Gran Turismo 7, Spider-Man, Red Dead, DualShock e HD Xbox 360.'],
         ['Móveis', 'Móveis', 'Cozinhas moduladas Siena e Emilly Pop para otimizar espaços.'],
         ['Streaming & TV', 'Streaming & TV', 'Roku Streaming Stick 2025 e TV Box Stick Smart 4K HDMI.'],
         ['TVs e Smart TVs', 'TVs', 'Painéis HD e 4K HDR com Android TV e conectividade.'],
@@ -1651,7 +1653,7 @@
                 <li>WhatsApp: (41) 98834-3733</li>
                 <li>E-mail: contato@beagleice.com.br</li>
                 <li>Telefone: (41) 98834-3733</li>
-                <li>Endereço: Rua Barão de Antonina — CEP 80510-020</li>
+                <li>Endereço: Rua Manoel Ribas — CEP 80510-020</li>
                 <li>Horário: Segunda a sexta, 8h às 19h</li>
               </ul>
             </div>
@@ -1691,7 +1693,7 @@
 
     function renderBlog() {
       const posts = [
-        ['Galaxy A17 com IA vs Galaxy A54', 'Comparativo objetivo de tela Super AMOLED, recursos Gemini e custo-benefício.'],
+        ['PlayStation 4 Pro ainda vale a pena?', 'Análise objetiva de desempenho em 4K dinâmico, catálogo de jogos e custo-benefício.'],
         ['GTA VI, GT7 e Red Dead: guia de games PS4/PS5', 'O que esperar dos lançamentos e clássicos em mídia física.'],
         ['Cozinha Siena vs Emilly Pop', 'Como escolher a cozinha modulada ideal para o seu espaço.']
       ];
@@ -1746,7 +1748,7 @@
 
         document.querySelectorAll('.nav-link[data-route]').forEach((btn) => { btn.classList.toggle('active', btn.dataset.route === route); });
 
-        const legalPriv = [['Quem somos', 'Beagle Ice — CPF 106.800.239-50, Rua Barão de Antonina — CEP 80510-020.'], ['Dados coletados', 'Nome, e-mail e histórico local de navegação/carrinho.'], ['Direitos LGPD', 'Acesso, correção, portabilidade e exclusão mediante solicitação.'], ['Contato', 'contato@beagleice.com.br']];
+        const legalPriv = [['Quem somos', 'Beagle Ice — CPF 106.800.239-50, Rua Manoel Ribas — CEP 80510-020.'], ['Dados coletados', 'Nome, e-mail e histórico local de navegação/carrinho.'], ['Direitos LGPD', 'Acesso, correção, portabilidade e exclusão mediante solicitação.'], ['Contato', 'contato@beagleice.com.br']];
         const legalTermos = [['Aceitação', 'Ao navegar na Beagle Ice você concorda com estes termos.'], ['Produtos e preços', 'Sujeitos a disponibilidade de estoque e promoções temporárias.'], ['Foro', 'Comarca de São Paulo - SP.']];
         const legalTrocas = [['Compromisso', 'Trocas e devoluções simples e transparentes.'], ['Prazo para solicitar (2 horas)', 'Divergências imediatas podem ser sinalizadas em até 2 horas após o recebimento.'], ['Condições', 'Produto lacrado ou com todos os acessórios e nota fiscal.']];
 
@@ -1815,4 +1817,3 @@
   </script>
 </body>
 </html>
-```[cite: 1]
